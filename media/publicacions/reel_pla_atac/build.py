@@ -7,7 +7,7 @@ SEQ = [  # font, inici, durada · ordre: cap a càmera → lateral → marxa (se
  (B/'IMG_4225.mov', 2.40, 2.90),  # ve corrent, mar
  (B/'IMG_4226.mov', 3.60, 2.35),  # ve corrent i arriba a prop, palmeres
  (B/'IMG_4227.mov', 1.00, 0.95),  # passa de costat amb el mar
- (B/'IMG_4223.mov', 1.35, 5.25),  # salta per sobre la càmera i marxa
+ (B/'IMG_4223.mov', 1.35, 3.25),  # salta per sobre la càmera i marxa
 ]
 VF = "scale=1080:1920:flags=lanczos,setsar=1,fps=30,eq=contrast=1.04:saturation=1.06,format=yuv420p"
 parts = []
