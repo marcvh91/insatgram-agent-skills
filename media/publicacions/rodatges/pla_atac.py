@@ -1,4 +1,4 @@
-"""Rodatge del carrusel «Pla d'atac: com començar a córrer des de zero» (es publica dc 16/12)."""
+"""Rodatge del carrusel «Pla d'atac: com començar a córrer des de zero» (es publica dt 15/12)."""
 import pathlib, sys
 D = pathlib.Path(__file__).parent; sys.path.insert(0, str(D))
 from lib import *
@@ -108,7 +108,7 @@ NOTES = "<b>Abans de gravar:</b> mira l'exemple orientatiu de la diapositiva 7 (
 if __name__ == "__main__":
     html_ = page("Rodatge Pla d'atac",
         "Rodatge <em>Pla d'atac: començar a córrer</em>",
-        "Dc 9/12 a les 13:00 a la consulta · ~20 min · polo de Tonus · 8 plans (fotos) · es publica el dc 16/12 a les 10:00 (carrusel de 10 diapositives).",
+        "Dc 9/12 a les 13:00 a la consulta · ~20 min · polo de Tonus · 8 plans (fotos) · es publica el dt 15/12 a les 10:00 (carrusel de 10 diapositives).",
         NORMES_BASE + ["Si et falta un company per a P3 i P7, fes-les igualment amb el que hi hagi: tinc alternatives del banc (secció 3)."],
         GUIO, ["#", "Títol", "Missatge (ref.)", "Imatge"], SHOTS, HAVES, CAPTION, REFS, NOTES)
     out = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else D / "pla_atac.html"

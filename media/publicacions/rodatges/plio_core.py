@@ -28,8 +28,8 @@ CORE = [
 ]
 IMGS = [x[2] for x in PLIO + CORE]
 
-SHOTS = ([shot(c, n, "Pliometria · horitzontal", g(f, n), do, fr, f"Reel pliometria (dl 11/01) · casella {i+1}") for i, (c, n, f, do, fr) in enumerate(PLIO)] +
-         [shot(c, n, "Core · horitzontal", g(f, n), do, fr, f"Reel core (dl 18/01) · casella {i+1}") for i, (c, n, f, do, fr) in enumerate(CORE)])
+SHOTS = ([shot(c, n, "Pliometria · horitzontal", g(f, n), do, fr, f"Reel pliometria (dv 15/01) · casella {i+1}") for i, (c, n, f, do, fr) in enumerate(PLIO)] +
+         [shot(c, n, "Core · horitzontal", g(f, n), do, fr, f"Reel core (dv 22/01) · casella {i+1}") for i, (c, n, f, do, fr) in enumerate(CORE)])
 
 GUIO = [
  ("Pliometria", "0–1,5 s", "Graella + franja lima <b>PLIOMETRIA PER CÓRRER</b> (portada)", "–"),
@@ -40,13 +40,13 @@ GUIO = [
  ("Core", "12–16 s", "«Sol, no et fa més ràpid» · «Dins d'un programa: −47 % lesions, 2–4 cops/setmana, 15–30 min» · <b>«Desa-ho per al teu proper entrenament»</b> (sense contactes)", "[1][3]"),
 ]
 
-CAPTION = """PLIOMETRIA (dl 11/01) · esborrany
+CAPTION = """PLIOMETRIA (dv 15/01) · esborrany
 Saltar també és entrenar per córrer 🦘 8 exercicis, de suau a intens.
 La pliometria millora el temps en 2–5 km i l'economia de cursa [7][8], amb més de 7 setmanes i 2 dies per setmana [9].
 💬 Quin fas ja? Digues-m'ho als comentaris.
 💾 Desa-ho per al teu proper entrenament.
 
-CORE (dl 18/01) · esborrany
+CORE (dv 22/01) · esborrany
 Core per córrer: dret, a una cama i resistint girs 🧱
 Sol, no et fa més ràpid [1]. Però un assaig amb 264 corredors populars: fer 2–4 cops per setmana 15–30 min d'exercicis de core, flexibilitat i control del moviment va reduir les lesions un 47 % en 9 mesos [3].
 💬 Quin d'aquests no has fet mai?
@@ -63,7 +63,7 @@ HAVES = []
 if __name__ == "__main__":
     html_ = page("Rodatge pliometria i core",
         "Rodatge <em>pliometria + core</em>",
-        "Dv 8/01 a les 13:00 · ~45 min · roba de córrer · 16 clips per a dos Reels en graella: pliometria (dl 11/01) i core (dl 18/01).",
+        "Dv 8/01 a les 13:00 · ~45 min · roba de córrer · 16 clips per a dos Reels en graella: pliometria (dv 15/01) i core (dv 22/01).",
         ["Mòbil <b>HORITZONTAL</b> al trípode, a l'altura del maluc i a 3–4 m: cada clip va en una casella apaïsada.",
          "Cos sencer i material dins del pla; mateix fons i llum per a tots.",
          "3–4 s per clip (2–3 repeticions) i 1 s de marge abans i després.",
