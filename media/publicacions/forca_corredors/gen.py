@@ -96,15 +96,18 @@ S[8] = f"""<div class="s" style="padding:0;background:#0B0F12">
 <div style="position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(180deg,rgba(11,15,18,.92) 0%,rgba(11,15,18,.75) 55%,rgba(11,15,18,0) 100%)"></div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:470px;background:linear-gradient(0deg,rgba(11,15,18,.95) 0%,rgba(11,15,18,.85) 60%,rgba(11,15,18,0) 100%)"></div>
 <div style="position:absolute;top:48px;left:70px;right:70px;font-weight:900;font-size:84px;line-height:.96;letter-spacing:-2.5px;text-transform:uppercase;color:#fff">Vols el teu <span style="color:#D4FF3F">pla de força?</span></div>
-<div style="position:absolute;bottom:60px;left:70px;right:70px;border:4px solid #D4FF3F;border-radius:22px;padding:22px 30px;background:rgba(11,15,18,.7)">
-<div style="font-size:40px;font-weight:800">WhatsApp <span style="color:#D4FF3F">627 148 092</span></div>
-<div style="font-size:40px;font-weight:800;margin-top:8px">Tonus <span style="color:#D4FF3F">601 983 214</span> <span style="font-size:28px;color:#B9C1C6;font-weight:600">«demana per mi»</span></div>
-<div style="font-size:40px;font-weight:800;margin-top:8px">🌐 <span style="color:#D4FF3F">marcvallfisio.com</span></div></div></div>"""
+<div style="position:absolute;bottom:60px;left:70px;right:70px;border:4px solid #D4FF3F;border-radius:22px;padding:24px 30px;background:rgba(11,15,18,.7)">
+<div style="font-size:46px;font-weight:900">Comenta <span style="color:#D4FF3F">«FORÇA»</span></div>
+<div style="font-size:34px;font-weight:700;margin-top:8px;color:#E8ECEF">i t'explico per privat com funciona el meu pla a mida i guiat</div>
+<div style="font-size:30px;font-weight:700;margin-top:12px;color:#B9C1C6">💾 Desa't el carrusel per a la propera sessió</div></div></div>"""
 
+import os
+ONLY = [int(x) for x in os.environ.get('ONLY','').split(',') if x]
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg_ = await b.new_page(viewport={"width": 1080, "height": 1350})
         for n, h in S.items():
+            if ONLY and n not in ONLY: continue
             t = D / "_tmp.html"; t.write_text(f"<html><head><meta charset=utf-8><style>{CSS}</style></head><body>{h}</body></html>")
             await pg_.goto(t.as_uri()); await pg_.wait_for_timeout(500)
             await pg_.screenshot(path=str(D / f"forca_{n}.png"))
