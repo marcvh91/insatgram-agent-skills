@@ -5,7 +5,7 @@ Estil «Foto a sang»: negre #0B0F12, lima #D4FF3F, Inter. El títol es veu des 
 ---
 
 ## A · «5 exercicis de força per córrer» · dt 29/12 10:00 · ~38 s
-**Gravació:** dv 18/12 · gimnàs · roba de córrer · mòbil **VERTICAL** al trípode, cos sencer, 2 s de marge abans i després.
+**Gravació:** dv 18/12 · gimnàs · guia: https://claude.ai/artifact/X2cZqXvk1KQAePi1pUW6WZ · roba de córrer · mòbil **VERTICAL** al trípode, cos sencer, 2 s de marge abans i després.
 
 | Temps | Imatge | Text a pantalla (a dalt, sense tapar-te) | Ref. |
 |---|---|---|---|
@@ -15,7 +15,7 @@ Estil «Foto a sang»: negre #0B0F12, lima #D4FF3F, Inter. El títol es veu des 
 | 15–21 s | 3 · Isomètric en gambada al multipower | **Empeny 3–5 s a tota força** · Força i tendó rotulià | [4][5] |
 | 21–29 s | 4 · Tres minis de 2–3 s: caure i frenar → caure i rebotar → salt al calaix | **De frenar a rebotar** · Salts reactius | [6] |
 | 29–34 s | 5 · Salts llargs alternant cames + peu coix | **Salts a una cama** · Com la passa de córrer | [7] |
-| 34–38 s | Foto del banc + crida | **Força + salts = el que més millora el rendiment** + WhatsApp · Tonus · web | [2] |
+| 34–38 s | Tu corrent d'esquena pel passeig (ja el tinc) | **Força + salts = el que més millora el rendiment** · «Desa-ho per a la teva propera sessió» (sense contactes) | [2] |
 
 **Clip de ganxo (3 preses):** «Si corres i només fas exercicis lleugers, et falten aquests cinc.» Mira a càmera i assenyala amunt cap al títol.
 **Referències:** [1] Llanos-Lagos 2024 Sports Med (economia) · [2] Llanos-Lagos 2024 Sports Med (rendiment) · [3] Trowell 2020 Sports Med · [4] Lum 2022 Res Q Exerc Sport · [5] Lazarczuk 2022 Sports Med · [6] Eihara 2024 Eur J Sport Sci · [7] Greenwood 2020.
@@ -24,7 +24,7 @@ Estil «Foto a sang»: negre #0B0F12, lima #D4FF3F, Inter. El títol es veu des 
 ---
 
 ## B · «Pliometria per córrer» (graella de 8) · dl 11/01 10:00 · ~16 s
-**Gravació:** dv 8/01 · mòbil **HORITZONTAL** (cada clip es veurà en una casella apaïsada de la graella) · trípode a l'altura del maluc, a 3–4 m · cos sencer i el material dins del pla · mateix fons i llum per a tots · 3–4 s per clip (2–3 repeticions).
+**Gravació:** dv 8/01 · guia: https://claude.ai/artifact/GkVLtGumvYsuAatc755Lfu · mòbil **HORITZONTAL** (cada clip es veurà en una casella apaïsada de la graella) · trípode a l'altura del maluc, a 3–4 m · cos sencer i el material dins del pla · mateix fons i llum per a tots · 3–4 s per clip (2–3 repeticions).
 
 Graella 2 columnes × 4 files, ordenada de **suau a intens**:
 
@@ -43,7 +43,7 @@ Graella 2 columnes × 4 files, ordenada de **suau a intens**:
 |---|---|
 | 0–1,5 s | Primer fotograma de la graella + franja central lima: **PLIOMETRIA PER CÓRRER** (portada) |
 | 1,5–12 s | Els 8 clips en bucle amb la seva etiqueta; la franja central segueix |
-| 12–16 s | Graella enfosquida + 3 línies: «Millora el temps en 2–5 km i l'economia [7][8]» · «Més de 7 setmanes, 2 dies/setmana [9]» · «De suau a intens» + «Desa-ho per al teu proper entrenament» + crida (WhatsApp · Tonus · web) |
+| 12–16 s | Graella enfosquida + 3 línies: «Millora el temps en 2–5 km i l'economia [7][8]» · «Més de 7 setmanes, 2 dies/setmana [9]» · «De suau a intens» + «Desa-ho per al teu proper entrenament» (sense contactes) |
 
 **Referències:** [1] Engeroff 2023 Sci Rep · [2] García-Pinillos 2020 IJSPP · [3] Eihara 2024 Eur J Sport Sci · [4] Lum 2022 Biol Sport · [5] Eihara 2026 Med Sci Sports Exerc · [6] Greenwood 2020 · [7] Ramírez-Campillo 2021 J Sports Sci (MA) · [8] Llanos-Lagos 2024 Sports Med · [9] Dudagoitia Barrio 2023 Kinesiology (MA).
 **Matís:** «caure i frenar» no té estudis propis en corredors → l'etiqueta diu que és el pas previ.
@@ -66,7 +66,7 @@ Graella en parelles (esquerra moviment · dreta «anti»), drets i a una cama se
 |---|---|
 | 0–1,5 s | Graella + franja central lima: **CORE EN POSICIÓ DE CÓRRER** (portada) |
 | 1,5–12 s | Els 8 clips en bucle amb etiqueta |
-| 12–16 s | Graella enfosquida + text honest: «Sol, no et fa més ràpid [1]» · «Dins d'un programa: −47 % lesions, 2–4 cops/setmana, 15–30 min [3]» · «Desa-ho per al teu proper entrenament» + crida |
+| 12–16 s | Graella enfosquida + text honest: «Sol, no et fa més ràpid [1]» · «Dins d'un programa: −47 % lesions, 2–4 cops/setmana, 15–30 min [3]» · «Desa-ho per al teu proper entrenament» (sense contactes) |
 
 **Referències:** [1] Dong 2023 Behav Sci (MA: el core millora la resistència del tronc i l'equilibri, però poc el rendiment específic) · [2] Leppänen 2024 BJSM (maluc i core guiat per fisio: −39 % lesions per sobrecàrrega en principiants) · [3] Naderi 2026 Res Sports Med, doi:10.1080/15438627.2025.2558950 (programa amb core, flexibilitat i control neuromuscular: −47 % lesions en 9 mesos).
 **Matís:** no hi ha estudis que comparin cada exercici concret en corredors → el Reel parla del programa en conjunt (core + maluc), no promet res d'un exercici en particular.

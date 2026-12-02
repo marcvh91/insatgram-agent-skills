@@ -78,7 +78,7 @@ input:focus-visible{{outline:2px solid var(--lime);outline-offset:2px}}
 <header><h1>Rodatge <em>4 errors quan comences a córrer</em></h1><p class="lead">Dc 2/12 a les 13:00 a la consulta · ~20 min · es publica dc 9/12. 6 clips parlant + 3 recursos curts. Els plans corrent i les fotos al banc ja els tinc del 26/11.</p></header>
 <section><h2>Normes</h2><div class="box"><ul>
 <li><b>Polo de Tonus</b>, paret blanca, <b>sense bombetes grogues</b>; tots els clips seguits, amb la mateixa llum.</li>
-<li><b>Càmera del darrere 1×</b>, 4K 30 fps, <b>vídeo HDR desactivat</b>, <b>bloqueig AE/AF</b> sobre la teva cara.</li>
+<li><b>Càmera del darrere 1×</b>, <b>bloqueig AE/AF</b> sobre la teva cara.</li>
 <li><b>Pla A:</b> trípode a 1,5 m, cintura amunt. <b>Pla B:</b> trípode a 1 m i girat 45°.</li>
 <li>Teleprompter en un altre aparell just sota l'objectiu (reel «Errors»).</li>
 <li>Energia +30 %, comença cada frase en moviment, 3 preses de cada. Un vídeo per clip, adjuntat al xat.</li>
