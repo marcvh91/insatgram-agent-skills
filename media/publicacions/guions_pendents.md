@@ -10,9 +10,9 @@
 | Quan | Què | Per a |
 |---|---|---|
 | Dc 2/12 · 13:00 (reserva dj 3 i dv 4) | 6 clips parlant (polo Tonus) · [guia](https://claude.ai/artifact/FGwRnsgx8x3ix9JQEL8amf) | Reel errors (dc 9/12) |
-| Dc 9/12 · 13:00 (reserva dj 10) | 8 fotos a la consulta, polo Tonus · [guia](https://claude.ai/artifact/C3FN7KcRKfs6SpVNh6Fara) | Carrusel Pla d'atac (dc 16/12) |
+| Dc 9/12 · 13:00 (reserva dj 10) | 8 fotos a la consulta, polo Tonus · [guia](https://claude.ai/artifact/C3FN7KcRKfs6SpVNh6Fara) | Carrusel Pla d'atac (dt 15/12) |
 | Dv 18/12 · 13:00 | Clips força + 2 fotos carrusel · [guia](https://claude.ai/artifact/X2cZqXvk1KQAePi1pUW6WZ) | Reel força (dt 29/12) + carrusel 3 pilars (dl 21/12) |
-| Dv 8/01 · 13:00 | 16 clips pliometria + core · [guia](https://claude.ai/artifact/GkVLtGumvYsuAatc755Lfu) | Reels 11 i 18/01 |
+| Dv 8/01 · 13:00 | 16 clips pliometria + core · [guia](https://claude.ai/artifact/GkVLtGumvYsuAatc755Lfu) | Reels dv 15 i dv 22/01 |
 | — | Res: la faig jo amb el banc de fotos | Story 30/12 |
 | Per decidir | Fotos 1–10 a la consulta amb polo Tonus | Banc de fotos |
 
@@ -43,7 +43,7 @@ Vídeo de la cinta (consentiment signat), només text + música. El peu acaba am
 
 ---
 
-## Dc 16/12 · 10:00 · CARRUSEL «Pla d'atac: com començar a córrer des de zero» (10 diapositives)
+## Dt 15/12 · 10:00 · CARRUSEL «Pla d'atac: com començar a córrer des de zero» (10 diapositives)
 **Rodatge dc 9/12** (8 fotos a la consulta). Guia amb el text complet i 9 referències: https://claude.ai/artifact/C3FN7KcRKfs6SpVNh6Fara
 **Evidència de progressió (cerca 2/12, PubMed/Consensus/SciSpace):** els programes per començar duren 9–12 setmanes [Relph 2023, Couch-to-5k de 9 setmanes; Neason 2025, BJSM, assaig de 12 setmanes amb 3 × 30 min caminar-córrer, en adults amb mal d'esquena crònic]; no hi ha una progressió òptima demostrada [Fredette 2022, J Athl Train, RS] → l'exemple de setmanes de la diap. 7 és pauta clínica de Marc, etiquetada «exemple orientatiu».
 | # | Diapositiva | Missatge | Ref. | Imatge |
@@ -61,10 +61,15 @@ Vídeo de la cinta (consentiment signat), només text + música. El peu acaba am
 
 ---
 
+## Dv 18/12 · 10:00 · REEL PROMO «Pla d'atac amb seguiment setmanal» — PROGRAMAT
+Compilació de 4 plans corrent (26/11): cap a càmera ×2 → lateral → salt per sobre la càmera i marxa. Sense text al vídeo; portada amb títol. Peu: 4 casos (des de zero, després de lesió, aturat, estancat) · entrevista inicial · pla setmanal · seguiment en línia o WhatsApp · força guiada · «Comenta PLA PERSONAL o per privat». Sense telèfons.
+
+---
+
 ## Dl 21/12 · 10:00 · CARRUSEL «Els 3 pilars de la força per córrer» — PROGRAMAT
 **2/12:** diapositiva 8 refeta sense telèfons («Comenta FORÇA») i pujada a Metricool. Al rodatge del dv 18/12: F1 portada amb polo Tonus (substitueix la foto del pijama negre si el contracte White Dragon no està signat) + F2 cadira a la paret + fotogrames d'esquat (C1) i salt al calaix (C4) per substituir les il·lustracions «exemple». Si no hi ha fotos, es publica tal com està. **29/11:** peu reescrit (ven el pla de força, «Comenta FORÇA» + desar).
 
-## Dt 29/12 · Reel força · Dl 11/01 · Reel pliometria · Dl 18/01 · Reel core
+## Dt 29/12 · Reel força · Dv 15/01 · Reel pliometria · Dv 22/01 · Reel core (gener: passats de dilluns a divendres 10:00, millor franja de Metricool)
 Guions a `reels_forca/guions_3_reels.md` (finals sense contactes). Guies de rodatge: força https://claude.ai/artifact/X2cZqXvk1KQAePi1pUW6WZ · pliometria + core https://claude.ai/artifact/GkVLtGumvYsuAatc755Lfu
 
 ---
