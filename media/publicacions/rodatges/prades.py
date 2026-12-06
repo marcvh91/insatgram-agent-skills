@@ -50,6 +50,8 @@ DIES = [
   ("C4", "Comptar amb els dits", "1, 2, 3, 4 i 5 amb els dits (un clip per número).", "V · 2 s cadascun", "Llistes («5 errors…»)"),
   ("C5", "Mà al genoll / turmell / Aquil·les", "Aturat al sender, cara de molèstia (un clip per zona).", "V · 5 s cadascun", "Reels de lesions"),
   ("C6", "Gest d'«escolta»", "Mà a l'orella, com dient «escolta això».", "V · 3 s", "Inicis de Reels"),
+  ("C7", "Ganxo pulsacions", "En una pujada, mires a càmera esbufegant i dius: «Surts a córrer mirant les pulsacions… o a cegues?»", "V · 4 s · 3 preses", "Reel pulsacions (dv 8/01), segon 0"),
+  ("C8", "Test de la parla", "Corrent suau cap a càmera, dius una frase sencera sense tallar-te: «Si pots parlar així, vas en zona 2».", "V · 6 s · 2 preses", "Reel pulsacions (dv 8/01)"),
  ]),
  ("dt29", "Dt 29/12", "Sessió de fotos (portades)", "C i D", "Fotos o 3–4 s de vídeo. Deixa sempre un terç buit a dalt per al títol.", [
   ("R1", "Retrat amb paisatge", "De cintura amunt, somrient, la muntanya al fons.", "V · espai buit a dalt", "Portades de carrusel"),

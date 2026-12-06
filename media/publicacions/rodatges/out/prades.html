@@ -1,0 +1,127 @@
+<title>Rodatge trail a Prades</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;800;900&display=swap">
+<style>
+:root{--bg:#0B0F12;--panel:#12181C;--panel2:#171E23;--line:#263038;--fg:#E8ECEF;--mute:#9AA5AC;--lime:#D4FF3F;--warn:#FFB36B;--font:Inter,system-ui,sans-serif;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--font);margin:0}
+.wrap{max-width:780px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:30px}
+h1{font-size:clamp(28px,7vw,40px);font-weight:900;letter-spacing:-1.5px;line-height:1.02;margin:0;text-wrap:balance} h1 em{font-style:normal;color:var(--lime)}
+.lead{color:var(--mute);margin:8px 0 0}
+h2{font-size:22px;font-weight:900;letter-spacing:-.5px;margin:0 0 10px} h2 span{color:var(--lime)}
+section{display:grid}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.box ul{margin:0;padding-left:18px;display:grid;gap:6px} .box.warn{border-color:color-mix(in srgb,var(--warn) 50%,transparent)} .box.warn b{color:var(--warn)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px} th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--panel2);color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em} td b{color:var(--lime)} tr:last-child td{border-bottom:0}
+.tag{display:inline-block;font-size:12px;font-weight:800;border-radius:6px;padding:1px 7px;background:var(--lime);color:#0B0F12} .tag.old{background:var(--panel2);color:var(--fg);border:1px solid var(--line)}
+ol.clips,ul.haves{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.clip{display:grid;grid-template-columns:120px 1fr;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px}
+figure{margin:0} figure img,.ph{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block;background:var(--panel2)}
+.ph{display:grid;place-items:center;border:1px dashed var(--line);text-align:center;padding:8px;box-sizing:border-box} .ph span{color:var(--mute);font-size:12px;font-weight:700}
+.txt{min-width:0;display:grid;gap:8px;align-content:start}
+.hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.pill{font-size:12px;font-weight:700;background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--mute)} .pill.set{color:var(--lime);border-color:color-mix(in srgb,var(--lime) 40%,transparent)}
+.say{margin:0;font-size:17px;font-weight:600;line-height:1.35} .say b{color:var(--lime)}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px} dt{color:var(--mute);font-weight:600} dd{margin:0;min-width:0}
+.chk{display:inline-flex;align-items:center;gap:6px;cursor:pointer} .chk input{width:20px;height:20px;accent-color:var(--lime)} .chk span{font-weight:900;color:var(--lime)}
+.haves{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}
+.have{display:grid;grid-template-columns:70px 1fr;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px} .have p{margin:2px 0 0;color:var(--mute);font-size:13px}
+.cap{white-space:pre-wrap;font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0;font-family:var(--font)}
+.refs{font-size:13px;color:var(--mute);padding-left:22px;margin:10px 0 0;display:grid;gap:4px}
+input:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+@media (max-width:480px){.clip{grid-template-columns:92px 1fr} .say{font-size:16px}}
+
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px} nav a{color:var(--fg);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-weight:700;font-size:13px}
+nav a:focus-visible,nav a:hover{border-color:var(--lime);color:var(--lime)}
+.prog{margin-top:14px;height:10px;background:var(--panel2);border-radius:99px;overflow:hidden;border:1px solid var(--line)} .prog i{display:block;height:100%;width:0;background:var(--lime)}
+.ptxt{color:var(--mute);font-size:13px;margin-top:6px;font-variant-numeric:tabular-nums}
+ol.rows{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:auto 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;align-items:start}
+.row:has(input:checked){opacity:.55} .rt{min-width:0} .rt p{margin:3px 0 0;font-size:14px} .m{display:flex;flex-wrap:wrap;gap:6px;align-items:center} .use{color:var(--mute);font-size:13px}
+.cnt{color:var(--lime);font-weight:800}
+section h2{margin-bottom:4px} section .lead{margin:0 0 10px}
+</style>
+<main class="wrap">
+<header><h1>Rodatge <em>trail a Prades</em></h1>
+<p class="lead">23, 24 i 25/12 i 27–30/12. Un tema per dia: pujades, baixades, pla i estil de vida, força a la muntanya, clips teus a càmera, fotos de portada i reserva. Marca cada pla quan el tinguis.</p>
+<div class="prog"><i id="bar"></i></div><p class="ptxt" id="ptxt">0 de 46 plans</p>
+<nav><a href="#dc23">Dc 23/12</a><a href="#dj24">Dj 24/12</a><a href="#dv25">Dv 25/12</a><a href="#dg27">Dg 27/12</a><a href="#dl28">Dl 28/12</a><a href="#dt29">Dt 29/12</a><a href="#dc30">Dc 30/12</a></nav></header>
+<section><h2>Normes</h2><div class="box"><ul>
+<li><b>V</b> = mòbil vertical (Reels i portades). <b>H</b> = horitzontal (graelles i portades amb text al costat). <b>CL</b> = càmera lenta (només per a tècnica; ho marco com a tal al muntatge).</li>
+<li>De cada pla: <b>2–3 preses</b>, comença a gravar 2 s abans i para 2 s després.</li>
+<li>Millor llum: primera hora o 1 h abans de la posta (a Prades es pon cap a les 17:45). Evita el migdia amb el sol a sobre.</li>
+<li>Canvia de roba segons el dia (a sota). <b>Sense marques ni dorsals grans visibles</b> si pots.</li>
+<li>Mòbil a terra, sobre una roca o en un trípode petit. Si va algú amb tu, que et segueixi de costat en els plans de pujada i baixada.</li>
+<li>Envia-ho per dies, adjuntat al xat, i digues el codi del pla (p. ex. «U3 bona»).</li>
+<li>Seguretat: a l'hivern hi pot haver gel a les baixades de pedra; fes els plans tècnics on el terra estigui sec.</li>
+</ul></div></section>
+<section><h2>Roba</h2><div class="box"><ul><li>Roba A · samarreta clara + mallot curt</li><li>Roba B · samarreta fosca + armilla d&#x27;hidratació</li><li>Roba C · tallavents o jaqueta de color viu</li><li>Roba D · màniga llarga tèrmica + mallot llarg</li></ul></div></section>
+<section id="dc23"><h2><span>Dc 23/12 ·</span> Pujades</h2>
+<p class="lead">Roba: <b>A</b> · Tria una pujada dreta i una de suau, amb sender net. <span class="cnt" data-day="dc23"></span></p><ol class="rows" data-day="dc23"><li class="row"><label class="chk"><input type="checkbox" data-k="U1"><span>U1</span></label>
+<div class="rt"><b>Pujada corrent de cara</b><p>Puja corrent cap a la càmera, passa curta i ràpida.</p><p class="m"><span class="pill set">V · mòbil a terra o a l&#x27;altura del genoll, 10 s</span> <span class="use">→ Reels de tècnica en pujada, ganxos</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="U2"><span>U2</span></label>
+<div class="rt"><b>Pujada caminant ràpid</b><p>Mans als genolls i després braços actius, ritme fort.</p><p class="m"><span class="pill set">V · de costat a 3 m, 10 s</span> <span class="use">→ «Caminar també és entrenar»: quan caminar és més eficient que córrer</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="U3"><span>U3</span></label>
+<div class="rt"><b>Pujada amb bastons</b><p>Bastons coordinats amb les cames.</p><p class="m"><span class="pill set">V i H · de 3/4 davant, 10 s</span> <span class="use">→ Peces sobre bastons i curses llargues</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="U4"><span>U4</span></label>
+<div class="rt"><b>Peus en pujada</b><p>Passa curta, peu sota el cos.</p><p class="m"><span class="pill set">V · CL · primer pla dels peus, de costat, 5 s</span> <span class="use">→ Tècnica de recolzament, cadència</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="U5"><span>U5</span></label>
+<div class="rt"><b>Pujada des de dalt</b><p>Tu pujant cap a la càmera que és a dalt de tot.</p><p class="m"><span class="pill set">V · pla obert, 10 s</span> <span class="use">→ Portades i ganxos amb paisatge</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="U6"><span>U6</span></label>
+<div class="rt"><b>Arribada a dalt</b><p>Arribes, respires, mires el paisatge, somrius.</p><p class="m"><span class="pill set">V · de cintura amunt, 6 s</span> <span class="use">→ Tancaments, stories, motivació</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="U7"><span>U7</span></label>
+<div class="rt"><b>Esprints curts en pujada</b><p>3 esprints de 8–10 s amb recuperació caminant.</p><p class="m"><span class="pill set">H · de costat a 5 m (graella)</span> <span class="use">→ Reel de pliometria/potència en pujada</span></p></div></li></ol></section><section id="dj24"><h2><span>Dj 24/12 ·</span> Baixades</h2>
+<p class="lead">Roba: <b>B</b> · Tria una baixada tècnica (pedra) i una de corredora (pista). <span class="cnt" data-day="dj24"></span></p><ol class="rows" data-day="dj24"><li class="row"><label class="chk"><input type="checkbox" data-k="B1"><span>B1</span></label>
+<div class="rt"><b>Baixada tècnica de cara</b><p>Baixes cap a la càmera, passos curts i ràpids.</p><p class="m"><span class="pill set">V · mòbil a terra al final de la baixada, 10 s</span> <span class="use">→ Reels de tècnica en baixada</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="B2"><span>B2</span></label>
+<div class="rt"><b>Peus en baixada tècnica</b><p>Peus sobre pedres, cadència alta.</p><p class="m"><span class="pill set">V · CL · primer pla de peus, 5 s</span> <span class="use">→ Recolzament en baixada, turmells</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="B3"><span>B3</span></label>
+<div class="rt"><b>Baixada corredora</b><p>Baixada ràpida per pista, braços oberts per equilibri.</p><p class="m"><span class="pill set">V · de costat a 5 m, 10 s</span> <span class="use">→ Excèntric i quàdriceps, agulletes</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="B4"><span>B4</span></label>
+<div class="rt"><b>Baixada «malament» vs «bé»</b><p>1a presa: frenant de talons, cos enrere. 2a: cos endavant, passes curtes.</p><p class="m"><span class="pill set">V · mateix pla per a les dues preses, 8 s cadascuna</span> <span class="use">→ Reel comparatiu (error vs correcte)</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="B5"><span>B5</span></label>
+<div class="rt"><b>Baixada des de darrere</b><p>Corres baixada allunyant-te de la càmera.</p><p class="m"><span class="pill set">V · darrere teu, 10 s</span> <span class="use">→ Transicions i finals</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="B6"><span>B6</span></label>
+<div class="rt"><b>Genolls en baixada</b><p>Flexió del genoll a cada passa.</p><p class="m"><span class="pill set">V · CL · de costat a l&#x27;altura del genoll, 5 s</span> <span class="use">→ Genoll, dolor rotulià, cintilla</span></p></div></li></ol></section><section id="dv25"><h2><span>Dv 25/12 ·</span> Pla i estil de vida (dia tranquil)</h2>
+<p class="lead">Roba: <b>C</b> · Sortida suau. Plans curts, molt estètics. <span class="cnt" data-day="dv25"></span></p><ol class="rows" data-day="dv25"><li class="row"><label class="chk"><input type="checkbox" data-k="P1"><span>P1</span></label>
+<div class="rt"><b>Corrent en pla amb paisatge</b><p>Corres per un tram pla i obert.</p><p class="m"><span class="pill set">V i H · pla molt obert, tu petit, 10 s</span> <span class="use">→ Fons de portades i carrusels</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="P2"><span>P2</span></label>
+<div class="rt"><b>Cordar-se les bambes</b><p>Cordes les bambes assegut en una roca.</p><p class="m"><span class="pill set">V · primer pla de mans, 6 s</span> <span class="use">→ Inicis de Reels, «comencem»</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="P3"><span>P3</span></label>
+<div class="rt"><b>Preparar la motxilla</b><p>Poses aigua, gel i tallavents a l&#x27;armilla.</p><p class="m"><span class="pill set">V · zenital (des de dalt), 8 s</span> <span class="use">→ Preparació de curses, nutrició</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="P4"><span>P4</span></label>
+<div class="rt"><b>Beure i menjar</b><p>Beus de la flascó i obres un gel mentre camines.</p><p class="m"><span class="pill set">V · de 3/4, 6 s</span> <span class="use">→ Hidratació i nutrició en trail</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="P5"><span>P5</span></label>
+<div class="rt"><b>Mirar el rellotge</b><p>Consultes el rellotge en ple trote.</p><p class="m"><span class="pill set">V · primer pla del canell, 4 s</span> <span class="use">→ Càrrega, ritme, regla del 10 %</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="P6"><span>P6</span></label>
+<div class="rt"><b>Sortida o posta de sol</b><p>Silueta corrent a contrallum.</p><p class="m"><span class="pill set">V i H · contrallum, 10 s</span> <span class="use">→ Portades, tancaments, stories</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="P7"><span>P7</span></label>
+<div class="rt"><b>Pas per l&#x27;entorn de Prades</b><p>Corres per un carrer o camí del poble (pedra vermella).</p><p class="m"><span class="pill set">V · 8 s</span> <span class="use">→ Identitat local, Camp de Tarragona</span></p></div></li></ol></section><section id="dg27"><h2><span>Dg 27/12 ·</span> Força i salts a la muntanya</h2>
+<p class="lead">Roba: <b>D</b> · Busca una roca estable i un tram de pujada curt. <span class="cnt" data-day="dg27"></span></p><ol class="rows" data-day="dg27"><li class="row"><label class="chk"><input type="checkbox" data-k="F1"><span>F1</span></label>
+<div class="rt"><b>Salts en pujada</b><p>Salts llargs alternant cames costa amunt, 6 salts.</p><p class="m"><span class="pill set">H · de costat a 4 m</span> <span class="use">→ Reel de pliometria, graella</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="F2"><span>F2</span></label>
+<div class="rt"><b>Peu coix en pujada</b><p>3 salts a una cama costa amunt, cada cama.</p><p class="m"><span class="pill set">H · de costat</span> <span class="use">→ Pliometria a una cama</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="F3"><span>F3</span></label>
+<div class="rt"><b>Pujar a la roca a una cama</b><p>Step-up a una roca de 40 cm, 5 per cama.</p><p class="m"><span class="pill set">V · de 3/4</span> <span class="use">→ Força a una cama, genoll</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="F4"><span>F4</span></label>
+<div class="rt"><b>Talons a la roca</b><p>Elevacions de taló a una cama a la vora d&#x27;una roca.</p><p class="m"><span class="pill set">V · de costat, primer pla del turmell</span> <span class="use">→ Aquil·les, bessó, sòleo</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="F5"><span>F5</span></label>
+<div class="rt"><b>Esquat búlgar a la roca</b><p>Peu del darrere sobre la roca, 5 per cama.</p><p class="m"><span class="pill set">V · de costat</span> <span class="use">→ Força per córrer, glutis</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="F6"><span>F6</span></label>
+<div class="rt"><b>Planxa lateral a terra</b><p>Planxa lateral aixecant la cama, amb paisatge al fons.</p><p class="m"><span class="pill set">H · de costat</span> <span class="use">→ Core, cintilla, gluti mitjà</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="F7"><span>F7</span></label>
+<div class="rt"><b>Caure i frenar d&#x27;una roca</b><p>Baixes d&#x27;un salt d&#x27;una roca baixa i aguantes 2 s.</p><p class="m"><span class="pill set">V · de 3/4</span> <span class="use">→ Aterratges, prevenció</span></p></div></li></ol></section><section id="dl28"><h2><span>Dl 28/12 ·</span> Clips teus a càmera (sense text)</h2>
+<p class="lead">Roba: <b>A o B</b> · Mòbil al trípode o a una roca, de cintura amunt, espai buit a dalt. <span class="cnt" data-day="dl28"></span></p><ol class="rows" data-day="dl28"><li class="row"><label class="chk"><input type="checkbox" data-k="C1"><span>C1</span></label>
+<div class="rt"><b>Assenyalant amunt</b><p>Mires a càmera i assenyales amunt (allà hi anirà un títol).</p><p class="m"><span class="pill set">V · 4 s · 3 preses</span> <span class="use">→ Ganxos de qualsevol Reel</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="C2"><span>C2</span></label>
+<div class="rt"><b>Assentint / no</b><p>Fas «sí» amb el cap i, en una altra presa, «no» amb el dit.</p><p class="m"><span class="pill set">V · 3 s cadascun</span> <span class="use">→ Mites i veritats</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="C3"><span>C3</span></label>
+<div class="rt"><b>Cara de cansament</b><p>Arribes esbufegant, mans als genolls, i després somrius.</p><p class="m"><span class="pill set">V · 6 s</span> <span class="use">→ Humor, ganxos, càrrega</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="C4"><span>C4</span></label>
+<div class="rt"><b>Comptar amb els dits</b><p>1, 2, 3, 4 i 5 amb els dits (un clip per número).</p><p class="m"><span class="pill set">V · 2 s cadascun</span> <span class="use">→ Llistes («5 errors…»)</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="C5"><span>C5</span></label>
+<div class="rt"><b>Mà al genoll / turmell / Aquil·les</b><p>Aturat al sender, cara de molèstia (un clip per zona).</p><p class="m"><span class="pill set">V · 5 s cadascun</span> <span class="use">→ Reels de lesions</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="C6"><span>C6</span></label>
+<div class="rt"><b>Gest d&#x27;«escolta»</b><p>Mà a l&#x27;orella, com dient «escolta això».</p><p class="m"><span class="pill set">V · 3 s</span> <span class="use">→ Inicis de Reels</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="C7"><span>C7</span></label>
+<div class="rt"><b>Ganxo pulsacions</b><p>En una pujada, mires a càmera esbufegant i dius: «Surts a córrer mirant les pulsacions… o a cegues?»</p><p class="m"><span class="pill set">V · 4 s · 3 preses</span> <span class="use">→ Reel pulsacions (dv 8/01), segon 0</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="C8"><span>C8</span></label>
+<div class="rt"><b>Test de la parla</b><p>Corrent suau cap a càmera, dius una frase sencera sense tallar-te: «Si pots parlar així, vas en zona 2».</p><p class="m"><span class="pill set">V · 6 s · 2 preses</span> <span class="use">→ Reel pulsacions (dv 8/01)</span></p></div></li></ol></section><section id="dt29"><h2><span>Dt 29/12 ·</span> Sessió de fotos (portades)</h2>
+<p class="lead">Roba: <b>C i D</b> · Fotos o 3–4 s de vídeo. Deixa sempre un terç buit a dalt per al títol. <span class="cnt" data-day="dt29"></span></p><ol class="rows" data-day="dt29"><li class="row"><label class="chk"><input type="checkbox" data-k="R1"><span>R1</span></label>
+<div class="rt"><b>Retrat amb paisatge</b><p>De cintura amunt, somrient, la muntanya al fons.</p><p class="m"><span class="pill set">V · espai buit a dalt</span> <span class="use">→ Portades de carrusel</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="R2"><span>R2</span></label>
+<div class="rt"><b>Retrat seriós</b><p>Mateix pla, mirada concentrada.</p><p class="m"><span class="pill set">V</span> <span class="use">→ Portades de lesions o mites</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="R3"><span>R3</span></label>
+<div class="rt"><b>Cos sencer amb bastons</b><p>Dret, bastons a la mà, en un cim o mirador.</p><p class="m"><span class="pill set">V i H</span> <span class="use">→ Portades de curses i força</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="R4"><span>R4</span></label>
+<div class="rt"><b>Assegut en una roca</b><p>Assegut, mirant l&#x27;horitzó, braços als genolls.</p><p class="m"><span class="pill set">V i H</span> <span class="use">→ Carrusels, tancaments</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="R5"><span>R5</span></label>
+<div class="rt"><b>Assegut amb molèstia</b><p>A la roca, mà al genoll o al turmell.</p><p class="m"><span class="pill set">V</span> <span class="use">→ Portades de lesions</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="R6"><span>R6</span></label>
+<div class="rt"><b>Acció congelada</b><p>Ràfega mentre saltes una pedra o corres de cara.</p><p class="m"><span class="pill set">V · ràfega</span> <span class="use">→ Portades dinàmiques</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="R7"><span>R7</span></label>
+<div class="rt"><b>Horitzontal amb espai lateral</b><p>Tu a un costat, paisatge a l&#x27;altre (per posar-hi text).</p><p class="m"><span class="pill set">H</span> <span class="use">→ Portades amb text al costat</span></p></div></li></ol></section><section id="dc30"><h2><span>Dc 30/12 ·</span> Reserva i el que falti</h2>
+<p class="lead">Roba: <b>La que menys hagis fet servir</b> · Repeteix el que no hagi sortit bé i grava la story del dia. <span class="cnt" data-day="dc30"></span></p><ol class="rows" data-day="dc30"><li class="row"><label class="chk"><input type="checkbox" data-k="X1"><span>X1</span></label>
+<div class="rt"><b>Plans pendents</b><p>Repeteix els plans que no tinguin la casella marcada.</p><p class="m"><span class="pill set">–</span> <span class="use">→ Completar el banc</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="X2"><span>X2</span></label>
+<div class="rt"><b>Foto per a la story del 30/12</b><p>Corrent de cara o al cim, somrient (story «2027: quin és el teu objectiu corrent?» a les 18:00).</p><p class="m"><span class="pill set">V · espai a baix per a l&#x27;adhesiu</span> <span class="use">→ Story del 30/12</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="X3"><span>X3</span></label>
+<div class="rt"><b>Timelapse</b><p>Mòbil fix 20–30 s amb núvols o posta (tu passant pel mig).</p><p class="m"><span class="pill set">H i V</span> <span class="use">→ Transicions, fons</span></p></div></li><li class="row"><label class="chk"><input type="checkbox" data-k="X4"><span>X4</span></label>
+<div class="rt"><b>Grup o companys (si n&#x27;hi ha)</b><p>Tu corrent amb algú, d&#x27;esquena o de costat.</p><p class="m"><span class="pill set">V</span> <span class="use">→ Comunitat, clubs</span></p></div></li></ol></section>
+<p class="lead">Les marques es guarden i les veig jo també: així sé quins plans tens.</p>
+</main>
+<script>
+(function(){var K='rodatge:prades';var st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(_){}
+var all=[].slice.call(document.querySelectorAll('input[data-k]'));var col=null;
+function upd(){var n=all.filter(function(i){return i.checked}).length;document.getElementById('bar').style.width=(100*n/all.length)+'%';document.getElementById('ptxt').textContent=n+' de '+all.length+' plans';
+document.querySelectorAll('ol.rows').forEach(function(o){var b=o.querySelectorAll('input'),c=[].filter.call(b,function(i){return i.checked}).length;var s=document.querySelector('.cnt[data-day="'+o.dataset.day+'"]');if(s)s.textContent='· '+c+'/'+b.length})}
+function apply(){all.forEach(function(i){i.checked=!!st[i.dataset.k]});upd()}
+all.forEach(function(i){i.addEventListener('change',function(){st[i.dataset.k]=i.checked;try{localStorage.setItem(K,JSON.stringify(st))}catch(_){}upd();
+if(col){col.doc(i.dataset.k).set({done:i.checked}).catch(function(){})}})});apply();
+if(window.claude&&claude.use){claude.use('db').then(function(db){if(!db)return;col=db.collection('shots');
+col.onSnapshot(function(snap){snap.docs.forEach(function(d){var v=d.data();if(v)st[d.id]=!!v.done});apply()},function(){})}).catch(function(){})}
+})();
+</script>

@@ -1,4 +1,4 @@
-# Guions pendents · @marcvallfisio (actualitzat 2/12/2026)
+# Guions pendents · @marcvallfisio (actualitzat 6/12/2026)
 
 **Procediment fix (Marc, 2/12):** per a CADA publicació, la setmana abans: recordatori de rodatge al calendari amb l'enllaç a una pàgina de rodatge (guió, plans amb imatges de referència, material que ja tinc, text de la publicació). No cal recordar 4K/30 fps (ja ho té per defecte). Aprofitar sempre el material ja emmagatzemat. Generador: `rodatges/lib.py`.
 
@@ -6,12 +6,20 @@
 
 **Norma (Marc, 29/11):** després de la story «Com demanar cita» del dl 30/11, CAP MÉS publicació d'aquest tipus (com contactar, com demanar cita). **Cap telèfon als textos ni a les diapositives:** els contactes ja són al perfil, i fer-hi anar la gent li dona visites (bo per a l'algoritme). Les peces que venen un servei (p. ex. pla de força) el venen, però el tancament és una acció que mogui l'algoritme (comentar una paraula clau, desar, compartir, visitar el perfil). **Missatge de fons de tot el contingut:** fisioteràpia d'alt nivell, basada en evidència científica; Marc sap el que fa i resol els problemes dels pacients amb totes les eines terapèutiques que té. Temes: patologies, exercicis, mites, tècniques innovadores i resultats amb pacients (vegeu `banc-de-temes.md`).
 
+
+**Optimització (6/12, dades Metricool oct–des):** el coll d'ampolla és el segon 0. Els Reels que comencen amb text sobre imatge perden el 70 % de la gent als 3 primers segons (drop 71 %, cadència 70 %); els que comencen amb tu en moviment o parlant en perden menys (debat 49 %, escalfament 55 %, cintilla 59 %). Normes noves:
+1. **Segon 0 = tu** (cara, moviment o pregunta en veu alta) i un títol de ≤ 5 paraules. Mai un pla buit ni text sol.
+2. **Cada tema en 3 temps:** story amb pregunta o enquesta abans → peça → story amb les respostes després. Les respostes alimenten el tema següent.
+3. **Reaprofitar:** cada peça llarga → 1 story de reforç i, si funciona, un carrusel o un Reel germà més endavant.
+4. **Paraula clau** als temes on Marc pot ajudar a mida (PLA PERSONAL, FORÇA, ZONES): genera comentaris i DM.
+
 ## Què necessito de tu (resum)
 | Quan | Què | Per a |
 |---|---|---|
 | Dc 2/12 · 13:00 (reserva dj 3 i dv 4) | 6 clips parlant (polo Tonus) · [guia](https://claude.ai/artifact/FGwRnsgx8x3ix9JQEL8amf) | Reel errors (dc 9/12) |
 | Dc 9/12 · 13:00 (reserva dj 10) | 8 fotos a la consulta, polo Tonus · [guia](https://claude.ai/artifact/C3FN7KcRKfs6SpVNh6Fara) | Carrusel Pla d'atac (dt 15/12) |
 | Dv 18/12 · 13:00 | Clips força + 2 fotos carrusel · [guia](https://claude.ai/artifact/X2cZqXvk1KQAePi1pUW6WZ) | Reel força (dt 29/12) + carrusel 3 pilars (dl 21/12) |
+| Dl 28/12 · Prades | C7 ganxo + C8 test de la parla · [guia Prades](https://claude.ai/artifact/SbKkp21WiK4VL9ifRrQK7b) | Reel pulsacions (dv 8/01) |
 | Dv 8/01 · 13:00 | 16 clips pliometria + core · [guia](https://claude.ai/artifact/GkVLtGumvYsuAatc755Lfu) | Reels dv 15 i dv 22/01 |
 | — | Res: la faig jo amb el banc de fotos | Story 30/12 |
 | Per decidir | Fotos 1–10 a la consulta amb polo Tonus | Banc de fotos |
@@ -71,6 +79,22 @@ Compilació de 4 plans corrent (26/11): cap a càmera ×2 → lateral → salt p
 
 ## Dt 29/12 · Reel força · Dv 15/01 · Reel pliometria · Dv 22/01 · Reel core (gener: passats de dilluns a divendres 10:00, millor franja de Metricool)
 Guions a `reels_forca/guions_3_reels.md` (finals sense contactes). Guies de rodatge: força https://claude.ai/artifact/X2cZqXvk1KQAePi1pUW6WZ · pliometria + core https://claude.ai/artifact/GkVLtGumvYsuAatc755Lfu
+
+---
+
+## Dv 8/01 · 10:00 · REEL «Corres mirant les pulsacions… o a cegues?» (~30 s) — NOU (6/12)
+**Sèrie:** story zona 2 (6/12, pregunta) → story ENQUESTA dl 4/01 19:00 «Corres amb pulsòmetre?» (Sí, i el segueixo · El porto però no el miro · A sensacions) → Reel dv 8/01 → story dl 11/01 amb els resultats i les millors respostes.
+**Material:** C7 i C8 (Prades, dl 28/12) · P5 rellotge (Prades) · IMG_4408 pujada caminant (6/12, ja el tinc) · C1 assenyalant.
+| # | Temps | Pla | Text a pantalla | Ref. |
+|---|---|---|---|---|
+| 1 | 0–3 s | C7 tu a càmera a la pujada: «Surts a córrer mirant les pulsacions… o a cegues?» | **CORRES A CEGUES?** | – |
+| 2 | 3–9 s | P5 rellotge | «220 − edat» pot fallar ±20 pulsacions | [1] |
+| 3 | 9–15 s | pujada Prades | En corredors, el 1r llindar cau de mitjana cap al 85 % de la FC màxima… però varia molt d'una persona a una altra | [2] |
+| 4 | 15–21 s | C8 test de la parla | Sense rellotge: si pots dir una frase sencera còmodament, vas suau | [3] |
+| 5 | 21–26 s | IMG_4408 caminant | Pujada dura? **Camina** i no surtis de zona | – |
+| 6 | 26–30 s | C1 assenyalant | Els maratonians més ràpids fan MÉS km suaus · **Comenta ZONES** | [4] |
+**Peu (esborrany):** ganxo «Corres mirant les pulsacions o a cegues?» · 4 punts amb [1]–[4] · «💬 I tu, pulsòmetre o sensacions? · Comenta ZONES i t'explico com calculo les teves · 💾 Desa-ho». Sense telèfons.
+**Refs:** [1] Martin J et al. PLoS One. 2025;20:e0335842. doi:10.1371/journal.pone.0335842 · [2] Esteve-Lanao J et al. Sports. 2026;14:29. doi:10.3390/sports14010029 · [3] Bok D et al. Sports Med. 2022;52:2085-109. doi:10.1007/s40279-022-01690-3 · [4] Muniz-Pumares D et al. Sports Med. 2025;55:1023-35. doi:10.1007/s40279-024-02137-7
 
 ---
 
