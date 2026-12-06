@@ -20,9 +20,9 @@
 | Quan | Què | Per a |
 |---|---|---|
 | Dt 8/12 · 19:00 | Enviar el DM de col·laboració a la cursa (text a baix) | Reel Riera de Gaià (dg 13/12) |
-| Dc 9/12 o dj 10/12 · 13:00 (opcional; dl 7 i dt 8 festius) | Per prioritat: H1 (1 min) → P1 + P8 (2 min) → E1–E5 (8 min) · [guia](https://claude.ai/artifact/1Rgb3TqCivrgvaVFk6DAZc) | Promo 18/12 · carrusel 15/12 (la resta de diapositives amb fotos guardades) · Reel errors (dt 5/01) |
+| Dc 9/12 o dj 10/12 · 13:00 (opcional; dl 7 i dt 8 festius) | Per prioritat: H1 (1 min) → P1 + P8 (2 min) · [guia](https://claude.ai/artifact/1Rgb3TqCivrgvaVFk6DAZc) | Promo 18/12 · carrusel 15/12 (la resta de diapositives amb fotos guardades) |
 | Dv 18/12 · 13:00 | Clips força + 2 fotos carrusel · [guia](https://claude.ai/artifact/X2cZqXvk1KQAePi1pUW6WZ) | Reel força (dt 29/12) + carrusel 3 pilars (dc 30/12) |
-| Dl 28/12 · Prades | C7 ganxo + C8 test de la parla · [guia Prades](https://claude.ai/artifact/SbKkp21WiK4VL9ifRrQK7b) | Reel pulsacions (dv 8/01) |
+| Prades 23–30/12 | E1–E5 (Reel 4 errors, pista plana) + C7 ganxo + C8 test de la parla · [guia Prades](https://claude.ai/artifact/SbKkp21WiK4VL9ifRrQK7b) | Reels 4 errors (dt 5/01) i pulsacions (dv 8/01) |
 | Dv 8/01 · 13:00 | 16 clips pliometria + core · [guia](https://claude.ai/artifact/GkVLtGumvYsuAatc755Lfu) | Reels dv 15 i dv 22/01 |
 | — | Res: la faig jo amb el banc de fotos | Story 30/12 |
 | Per decidir | Fotos 1–10 a la consulta amb polo Tonus | Banc de fotos |
@@ -39,8 +39,8 @@ Vídeo de la cinta (consentiment signat), només text + música. El peu acaba am
 
 ---
 
-## Dt 5/01 · 10:00 · REEL «4 errors de principiant» (20 s) — MOGUT del 9/12 (6/12: Marc no pot gravar fins dc/dj; Any Nou és quan més gent comença)
-Guió, clips E1–E5, peu i refs a la [guia del dl 7/12](https://claude.ai/artifact/1Rgb3TqCivrgvaVFk6DAZc). Segon 0: tu entrant al pla («Quatre errors que fa gairebé tothom que comença a córrer»). Errors: allargar de cop (+10 %) · oblidar lesions d'abans · un sol dia per setmana · bamba «pel peu». Final congelat «Quin fas tu? 👇». Refs: Frandsen 2025, van Poppel 2021, Abrahamson 2025, Relph 2022, Malisoux 2025.
+## Dt 5/01 · 10:00 · REEL «4 errors de principiant» (~14 s) — es grava a PRADES (Marc, 6/12), pista plana
+Clips E1–E5 a la [guia de Prades](https://claude.ai/artifact/SbKkp21WiK4VL9ifRrQK7b); peu i refs a la [guia del 7/12](https://claude.ai/artifact/1Rgb3TqCivrgvaVFk6DAZc). Frases ≤ 5 paraules («Quatre errors de principiant» · «U: allargar de cop»…); el detall en text a pantalla. Errors: allargar de cop (+10 %) · oblidar lesions d'abans · un sol dia per setmana · bamba «pel peu». Final congelat «Quin fas tu? 👇». Refs: Frandsen 2025, van Poppel 2021, Abrahamson 2025, Relph 2022, Malisoux 2025.
 
 ## Reel «3 regles» — DESCARTAT (6/12): el contingut ja és al carrusel del 15/12; no hi ha temps de gravar.
 
@@ -83,7 +83,7 @@ Guions a `reels_forca/guions_3_reels.md` (finals sense contactes). Guies de roda
 ---
 
 ## Dv 8/01 · 10:00 · REEL «Corres mirant les pulsacions… o a cegues?» (~24 s, cada bloc ≤ 4 s) — NOU (6/12)
-**Sèrie:** story zona 2 (6/12, pregunta) → story ENQUESTA dl 4/01 19:00 «Corres amb pulsòmetre?» (Sí, i el segueixo · El porto però no el miro · A sensacions) → Reel dv 8/01 → story dl 11/01 amb els resultats i les millors respostes.
+**Sèrie:** story ENQUESTA dl 4/01 19:00 sobre el vídeo story_zona2_v2.mp4 (la del 6/12 no es va penjar; versió curta «Pujada dura? Camino. I tu?») «Corres amb pulsòmetre?» (Sí, i el segueixo · El porto però no el miro · A sensacions) → Reel dv 8/01 → story dl 11/01 amb els resultats i les millors respostes.
 **Material:** C7 i C8 (Prades, dl 28/12) · P5 rellotge (Prades) · IMG_4408 pujada caminant (6/12, ja el tinc) · C1 assenyalant.
 | # | Temps | Pla | Text a pantalla | Ref. |
 |---|---|---|---|---|

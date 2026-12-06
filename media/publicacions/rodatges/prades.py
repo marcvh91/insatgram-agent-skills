@@ -52,6 +52,11 @@ DIES = [
   ("C6", "Gest d'«escolta»", "Mà a l'orella, com dient «escolta això».", "V · 3 s", "Inicis de Reels"),
   ("C7", "Ganxo pulsacions", "En una pujada, mires a càmera esbufegant i dius: «Surts a córrer mirant les pulsacions… o a cegues?»", "V · 4 s · 3 preses", "Reel pulsacions (dv 8/01), segon 0"),
   ("C8", "Test de la parla", "Corrent suau cap a càmera, dius una frase sencera sense tallar-te: «Si pots parlar així, vas en zona 2».", "V · 6 s · 2 preses", "Reel pulsacions (dv 8/01)"),
+  ("E1", "4 errors · ganxo", "En una pista plana, véns corrent cap a càmera, pares i dius: «Quatre errors de principiant.» Ensenyes 4 dits.", "V · 3 s · 3 preses", "Reel 4 errors (dt 5/01), segon 0"),
+  ("E2", "Error 1", "Corrent cap a càmera, 1 dit: «U: allargar de cop.»", "V · 2–3 s", "Reel 4 errors"),
+  ("E3", "Error 2", "Aturat, mà al genoll, 2 dits: «Dos: oblidar lesions d'abans.»", "V · 3 s", "Reel 4 errors"),
+  ("E4", "Error 3", "Caminant cap a càmera, 3 dits: «Tres: córrer un sol dia.»", "V · 3 s", "Reel 4 errors"),
+  ("E5", "Error 4", "Assegut a una roca, bamba a la mà, 4 dits: «Quatre: triar la bamba pel peu.» Somrius.", "V · 3 s", "Reel 4 errors, final"),
  ]),
  ("dt29", "Dt 29/12", "Sessió de fotos (portades)", "C i D", "Fotos o 3–4 s de vídeo. Deixa sempre un terç buit a dalt per al títol.", [
   ("R1", "Retrat amb paisatge", "De cintura amunt, somrient, la muntanya al fons.", "V · espai buit a dalt", "Portades de carrusel"),
@@ -115,6 +120,7 @@ section h2{{margin-bottom:4px}} section .lead{{margin:0 0 10px}}
 <li><b>Dc 13/01 · «Un dia d'entrenament amb mi a Prades»</b> (20 s): P2 bambes → U1–U3 pujades → B1 baixada → P6 contrallum. Veu teva en off o C3 cansament al final.</li>
 <li><b>Dc 20/01 · «Baixar sense destrossar-te els quàdriceps»</b> (20 s): ganxo C1 + B1–B6 (passa curta, mirada lluny, braços oberts).</li>
 <li><b>Dc 27/01 · «Pujades: bastons i passa curta»</b> (20 s): ganxo C1 + U1–U7.</li>
+<li><b>Dt 5/01 · «4 errors de principiant»</b> (~14 s): E1–E5 en una pista plana o camí ample (que sembli assequible per a qui comença, no un sender tècnic). Frases de ≤ 5 paraules; el detall va en text.</li>
 <li>Totes amb el segon 0 amb tu en moviment, títol ≤ 5 paraules i ubicació «Prades».</li>
 </ul></div></section>
 <section><h2>Roba</h2><div class="box"><ul>{roba}</ul></div></section>
