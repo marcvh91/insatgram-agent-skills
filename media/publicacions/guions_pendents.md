@@ -19,11 +19,12 @@
 ## Què necessito de tu (resum)
 | Quan | Què | Per a |
 |---|---|---|
-| Dl 7/12 · 10:30 Prades (reserva dt 8) | H1 + E1–E5 + C7 + W1 + C8, roba de trail · [guia](https://claude.ai/artifact/7hPMhcFJSzxwC1CGCFQ7Cm) | Promo 18/12 · 4 errors 5/01 · pulsacions 8/01 |
+| Dl 7/12 · 10:30 Prades | Bloc A: H1, E1–E5, C7, W1, C8 · Bloc B: fotos de portada R1–R7 · [guia](https://claude.ai/artifact/7hPMhcFJSzxwC1CGCFQ7Cm) · **R1 i E1–E5 abans de les 16:00** | Story dl 7 · Reels dc 9 i dv 11 · promo 18/12 · banc de portades |
+| Dt 8/12 · 10:30 Prades | U1, U2, U4, U5, U6, B1–B4, P2 (recursos) | Sèrie Prades (gener) |
 | Dt 8/12 · 19:00 | Enviar el DM de col·laboració a la cursa (text a baix) | Reel Riera de Gaià (dg 13/12) |
 | Dc 9/12 o dj 10/12 · 13:00 | P1 portada (bambes a la mà) + P8 retrat a la llitera, polo Tonus · [guia](https://claude.ai/artifact/C3FN7KcRKfs6SpVNh6Fara) | Carrusel 15/12 (la resta amb fotos guardades) |
 | Dv 18/12 · 13:00 | Clips força + 2 fotos carrusel · [guia](https://claude.ai/artifact/X2cZqXvk1KQAePi1pUW6WZ) | Reel força (dt 29/12) + carrusel 3 pilars (dc 30/12) |
-| Prades 23–30/12 | Sèrie trail · [guia Prades](https://claude.ai/artifact/SbKkp21WiK4VL9ifRrQK7b) | Sèrie Prades (gener) |
+| Prades 23–30/12 | La resta del pla (U3, U7, B5, B6, P, F, C, X) · [guia Prades](https://claude.ai/artifact/SbKkp21WiK4VL9ifRrQK7b) | Sèrie Prades (gener) |
 | Dv 8/01 · 13:00 | 16 clips pliometria + core · [guia](https://claude.ai/artifact/GkVLtGumvYsuAatc755Lfu) | Reels dv 15 i dv 22/01 |
 | — | Res: la faig jo amb el banc de fotos | Story 30/12 |
 | Per decidir | Fotos 1–10 a la consulta amb polo Tonus | Banc de fotos |
@@ -40,10 +41,14 @@ Vídeo de la cinta (consentiment signat), només text + música. El peu acaba am
 
 ---
 
-## Dt 5/01 · 10:00 · REEL «4 errors de principiant» (~14 s) — es grava a PRADES el dl 7/12, pista plana
+## Dc 9/12 · 10:00 · REEL «4 errors de principiant» (~14 s) — es grava a PRADES el dl 7/12, pista plana (6/12: tornat al 9/12)
 Clips E1–E5 a la [guia del 7/12](https://claude.ai/artifact/7hPMhcFJSzxwC1CGCFQ7Cm); peu i refs a la [guia del 7/12](https://claude.ai/artifact/1Rgb3TqCivrgvaVFk6DAZc). Frases ≤ 5 paraules («Quatre errors de principiant» · «U: allargar de cop»…); el detall en text a pantalla. Errors: allargar de cop (+10 %) · oblidar lesions d'abans · un sol dia per setmana · bamba «pel peu». Final congelat «Quin fas tu? 👇». Refs: Frandsen 2025, van Poppel 2021, Abrahamson 2025, Relph 2022, Malisoux 2025.
 
 ## Reel «3 regles» — DESCARTAT (6/12): el contingut ja és al carrusel del 15/12; no hi ha temps de gravar.
+
+## Dl 7/12 · 18:00 · STORY enquesta «Què et frena per començar a córrer?» amb la foto R1 (Por a lesionar-me · No sé per on començar · No tinc temps)
+
+## Ds 12/12 · 18:00 · STORY dorsal «Demà, Riera de Gaià» (ubicació + compte de la cursa)
 
 ## Dg 13/12 · 19:00 · REEL TRAIL RIERA DE GAIÀ en col·laboració (15–20 s) — NOU
 Escalfament (tu parlant) + sortida + arribada. Ubicació Riera de Gaià; col·laborador: compte de la cursa. **DM per enviar dt 8/12:**
@@ -83,8 +88,8 @@ Guions a `reels_forca/guions_3_reels.md` (finals sense contactes). Guies de roda
 
 ---
 
-## Dv 8/01 · 10:00 · REEL «Corres mirant les pulsacions… o a cegues?» (~24 s, cada bloc ≤ 4 s) — NOU (6/12)
-**Sèrie:** story ENQUESTA dl 4/01 19:00 sobre el vídeo story_zona2_v2.mp4 (la del 6/12 no es va penjar; versió curta «Pujada dura? Camino. I tu?») «Corres amb pulsòmetre?» (Sí, i el segueixo · El porto però no el miro · A sensacions) → Reel dv 8/01 → story dl 11/01 amb els resultats i les millors respostes.
+## Dv 11/12 · 10:00 · REEL «Corres mirant les pulsacions… o a cegues?» (~18 s) — avançat del 8/01 (6/12). Guió i peu definitius a la [guia del 7/12](https://claude.ai/artifact/7hPMhcFJSzxwC1CGCFQ7Cm): C7 «CORRES A CEGUES?» → W1 «220 − edat: ±20 pulsacions» → C8 «Si pots parlar, vas suau» → pujada «Camina» → «Comenta ZONES». (La taula de sota és l'esborrany antic.)
+**Sèrie:** story ENQUESTA dc 9/12 19:00 sobre el vídeo story_zona2_v2.mp4 (la del 6/12 no es va penjar; versió curta «Pujada dura? Camino. I tu?») «Corres amb pulsòmetre?» (Sí, i el segueixo · El porto però no el miro · A sensacions) → Reel dv 11/12 → story dl 14/12 amb els resultats i les millors respostes.
 **Material:** C7, C8 i W1 rellotge (Prades, dl 7/12) · IMG_4408 pujada caminant (6/12, ja el tinc) · C1 assenyalant.
 | # | Temps | Pla | Text a pantalla | Ref. |
 |---|---|---|---|---|
@@ -98,6 +103,8 @@ Guions a `reels_forca/guions_3_reels.md` (finals sense contactes). Guies de roda
 **Refs:** [1] Martin J et al. PLoS One. 2025;20:e0335842. doi:10.1371/journal.pone.0335842 · [2] Esteve-Lanao J et al. Sports. 2026;14:29. doi:10.3390/sports14010029 · [3] Bok D et al. Sports Med. 2022;52:2085-109. doi:10.1007/s40279-022-01690-3 · [4] Muniz-Pumares D et al. Sports Med. 2025;55:1023-35. doi:10.1007/s40279-024-02137-7
 
 ---
+
+## Dt 5/01 i dv 8/01 · LLIURES (els Reels s'han avançat al desembre)
 
 ## Sèrie «Trail a Prades» · dc 13, 20 i 27/01 · 10:00
 1/3 «Un dia d'entrenament amb mi a Prades» · 2/3 «Baixar sense destrossar-te els quàdriceps» · 3/3 «Pujades: bastons i passa curta». Material del rodatge de Prades (detall a la guia).

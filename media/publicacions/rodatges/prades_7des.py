@@ -1,71 +1,110 @@
-"""Rodatge a Prades dl 7/12 (reserva dt 8/12): Reel «4 errors» (dt 5/01), Reel pulsacions (dv 8/01),
-ganxo del Reel promo (dv 18/12). Estàndard: segon 0 = tu en moviment, frases ≤ 5–8 paraules, 3 preses."""
+"""Rodatge + sessió de fotos a Prades dl 7 i dt 8/12. Sense fotos de referència antigues: només esquemes.
+Alimenta: story dl 7/12, Reel 4 errors (dc 9/12), story zona 2 (dc 9/12), Reel pulsacions (dv 11/12),
+promo (dv 18/12), sèrie Prades (gener) i banc de portades."""
 import pathlib, sys
 D = pathlib.Path(__file__).parent; sys.path.insert(0, str(D))
 from lib import *
 import sessio_7des as S
-R = D / "ref"
-def r(f, alt): return img(R / f, alt)
+
+CAP_PULS = """Corres mirant les pulsacions… o a cegues? ⌚
+
+1️⃣ La fórmula «220 − edat» pot equivocar-se unes ±20 pulsacions en una persona concreta [1]. Les zones del rellotge poden no ser les teves.
+2️⃣ En corredors, el primer llindar cau de mitjana cap al 85 % de la freqüència màxima, però varia molt d'una persona a una altra [2].
+3️⃣ Sense rellotge: si pots dir frases senceres sense tallar-te, vas suau. El test de la parla s'ajusta bé al primer llindar [3].
+4️⃣ No és perdre el temps: els maratonians més ràpids són els que fan més proporció de quilòmetres suaus [4].
+
+⛰️ Pujada dura? Camina. Si no, se t'escapen les pulsacions i deixa de ser un entrenament suau.
+
+💬 Tu corres amb pulsòmetre o a sensacions? Comenta «ZONES» i t'explico com calculo les teves.
+💾 Desa-ho per a la propera sortida suau.
+
+Referències
+[1] Martin J et al. PLoS One. 2025;20(10):e0335842. doi:10.1371/journal.pone.0335842
+[2] Esteve-Lanao J et al. Sports. 2026;14(1):29. doi:10.3390/sports14010029
+[3] Bok D et al. Sports Med. 2022;52(9):2085-109. doi:10.1007/s40279-022-01690-3
+[4] Muniz-Pumares D et al. Sports Med. 2025;55(4):1023-35. doi:10.1007/s40279-024-02137-7
+
+#running #trailrunning #zona2 #pulsacions #corredors #fisioterapia #prades #campdetarragona"""
 
 GUIO = [
- ("<b>A · Promo</b> (dv 18/12)", "0–2 s", "H1 tu a càmera, cintura amunt", "<b>VOLS CÓRRER I NO SAPS COM?</b>"),
- ("<b>B · 4 errors</b> (dt 5/01)", "0–3 s", "E1 véns corrent i pares, 4 dits", "<b>4 ERRORS DE PRINCIPIANT</b>"),
- ("B", "3–5 s", "E2 trotant cap a càmera, 1 dit", "1 · Allargar de cop (+10 %)"),
- ("B", "5–8 s", "E3 aturat, mà al genoll, 2 dits", "2 · Oblidar lesions d'abans"),
- ("B", "8–11 s", "E4 caminant cap a càmera, 3 dits", "3 · Un sol dia per setmana"),
- ("B", "11–14 s", "E5 assegut, bamba a la mà, 4 dits", "4 · Bamba «pel tipus de peu»"),
- ("<b>C · Pulsacions</b> (dv 8/01)", "0–3 s", "C7 arribes esbufegant a la pujada", "<b>CORRES A CEGUES?</b>"),
- ("C", "3–7 s", "W1 rellotge de prop", "«220 − edat»: ±20 pulsacions d'error"),
- ("C", "7–12 s", "C8 trotant i parlant", "Si pots parlar, vas suau"),
+ ("<b>Dl 7 · 18:00 · Story</b>", "–", "R1 (foto d'avui)", "«Què et frena per començar a córrer?» + enquesta"),
+ ("<b>Dc 9 · 10:00 · Reel 4 errors</b>", "0–3 s", "E1", "<b>4 ERRORS DE PRINCIPIANT</b>"),
+ ("", "3–5 s", "E2", "1 · Allargar de cop (+10 %)"),
+ ("", "5–8 s", "E3", "2 · Oblidar lesions d'abans"),
+ ("", "8–11 s", "E4", "3 · Un sol dia per setmana"),
+ ("", "11–14 s", "E5 (congelat al final)", "4 · Bamba «pel tipus de peu» · Quin fas tu? 👇"),
+ ("<b>Dc 9 · 19:00 · Story</b>", "8 s", "Pujada en zona 2 (6/12)", "«Pujada dura? Camino. I tu?» + enquesta «Corres amb pulsòmetre?»"),
+ ("<b>Dv 11 · 10:00 · Reel pulsacions</b>", "0–3 s", "C7", "<b>CORRES A CEGUES?</b>"),
+ ("", "3–7 s", "W1", "«220 − edat»: ±20 pulsacions d'error"),
+ ("", "7–12 s", "C8", "Si pots parlar, vas suau"),
+ ("", "12–16 s", "Pujada en zona 2 (6/12)", "Pujada dura? <b>Camina</b>"),
+ ("", "16–18 s", "C8 congelat somrient", "Comenta ZONES 👇"),
+ ("<b>Ds 12 · Story</b>", "–", "Foto teva amb el dorsal (dissabte)", "«Demà, Riera de Gaià» + ubicació + compte de la cursa"),
+ ("<b>Dg 13 · 19:00 · Reel cursa</b>", "15–20 s", "Escalfament + sortida + arribada (diumenge)", "En col·laboració amb la cursa"),
 ]
 
+A = "Dl 7 · bloc A"
 SHOTS = [
- shot("H1", "Ganxo promo", "Camí ample · trípode a 1,2 m, altura del pit", r("b_caminant.jpg", "Caminant cap a càmera"),
-      "Fas 2 passes cap a càmera i pares; pregunta directa, cella aixecada. 1 s quiet al final.",
-      "Cintura amunt, espai buit a dalt.", "Reel promo dv 18/12, segon 0",
-      "Fa temps que vols córrer… i <b>no saps per on començar</b>?"),
- shot("E1", "4 errors · ganxo", "Pista plana · trípode a 1 m d'altura", r("b_cara.jpg", "Corrent de cara"),
-      "Surts a 6 m, véns corrent, pares a 1,5 m i ho dius ensenyant 4 dits.",
-      "Comença cos sencer, acaba cintura amunt.", "Reel B, segon 0", "<b>Quatre errors</b> de principiant."),
- shot("E2", "Error 1", "Mateix lloc", r("b_cara.jpg", "Trotant"),
-      "Trotant suau cap a càmera, 1 dit enlaire.", "Cintura amunt.", "Reel B", "U: <b>allargar de cop</b>."),
- shot("E3", "Error 2", "Mateix lloc · 45°", r("running_banc_genoll_dolor_camera.jpg", "Mà al genoll"),
-      "Aturat, mà al genoll, 2 dits, cara seriosa.", "Cintura amunt, girat 45°.", "Reel B", "Dos: oblidar <b>lesions d'abans</b>."),
- shot("E4", "Error 3", "Mateix lloc", r("b_caminant.jpg", "Caminant"),
-      "Caminant cap a càmera, 3 dits.", "Cintura amunt.", "Reel B", "Tres: córrer <b>un sol dia</b>."),
- shot("E5", "Error 4", "Roca o banc · trípode a 1 m", r("b_peus.jpg", "Bamba"),
-      "Assegut, bamba a la mà, 4 dits; acabes somrient (pla congelat del final).",
-      "Pla mitjà, bamba a l'altura del pit.", "Reel B, final", "Quatre: triar la bamba <b>pel peu</b>."),
- shot("C7", "Ganxo pulsacions", "Pujada · trípode més avall, càmera mirant amunt", r("trail_utmb_vallaran_2026_vertical.jpg", "Pujada"),
-      "Puges caminant ràpid, arribes a 1,5 m esbufegant i ho preguntes a càmera.",
-      "Cintura amunt, cel o arbres darrere.", "Reel C, segon 0",
+ shot("H1", "Ganxo promo", f"{A} · camí ample", ph("Cintura amunt · 2 passes i pares"),
+      "Fas 2 passes cap a càmera i pares; pregunta directa. 1 s quiet al final.", "Cintura amunt, espai buit a dalt.",
+      "Reel promo dv 18/12, segon 0", "Fa temps que vols córrer… i <b>no saps per on començar</b>?"),
+ shot("E1", "4 errors · ganxo", f"{A} · pista plana", ph("Véns corrent des de 6 m i pares"),
+      "Véns corrent, pares a 1,5 m i ho dius ensenyant 4 dits.", "Comença cos sencer, acaba cintura amunt.",
+      "Reel dc 9/12, segon 0", "<b>Quatre errors</b> de principiant."),
+ shot("E2", "Error 1", f"{A} · pista plana", ph("Trotant · 1 dit"), "Trotant suau cap a càmera, 1 dit.", "Cintura amunt.", "Reel dc 9/12", "U: <b>allargar de cop</b>."),
+ shot("E3", "Error 2", f"{A} · girat 45°", ph("Aturat · mà al genoll"), "Aturat, mà al genoll, 2 dits.", "Cintura amunt.", "Reel dc 9/12", "Dos: oblidar <b>lesions d'abans</b>."),
+ shot("E4", "Error 3", f"{A} · pista plana", ph("Caminant · 3 dits"), "Caminant cap a càmera, 3 dits.", "Cintura amunt.", "Reel dc 9/12", "Tres: córrer <b>un sol dia</b>."),
+ shot("E5", "Error 4", f"{A} · roca", ph("Assegut · bamba a la mà"), "Assegut, bamba a la mà, 4 dits; acabes somrient 2 s.", "Pla mitjà.", "Reel dc 9/12, final", "Quatre: triar la bamba <b>pel peu</b>."),
+ shot("C7", "Ganxo pulsacions", f"{A} · dalt d'una pujada", ph("Càmera més avall · arribes esbufegant"),
+      "Puges caminant ràpid, arribes a 1,5 m i ho preguntes esbufegant.", "Cintura amunt.", "Reel dv 11/12, segon 0",
       "Surts a córrer mirant <b>les pulsacions</b>… o a cegues?"),
- shot("W1", "Rellotge (recurs)", "Qualsevol lloc · mòbil a la mà", ph("Primer pla del rellotge"),
-      "Mires el rellotge amb les pulsacions a la pantalla. 4 s, sense parlar.", "Molt a prop.", "Reel C"),
- shot("C8", "Test de la parla", "Pista plana · trípode a 1 m", r("b_cara.jpg", "Trotant parlant"),
-      "Trotant MOLT suau cap a càmera i parlant sense tallar-te; pares al final.",
-      "Comença cos sencer, acaba cintura amunt.", "Reel C",
+ shot("W1", "Rellotge", f"{A} · qualsevol lloc", ph("Primer pla del rellotge"), "Mires el rellotge amb les pulsacions a la pantalla. 4 s, sense parlar.", "Molt a prop.", "Reel dv 11/12"),
+ shot("C8", "Test de la parla", f"{A} · pista plana", ph("Trotant molt suau i parlant"),
+      "Trotant MOLT suau cap a càmera, parlant sense tallar-te; pares i somrius 2 s.", "Cos sencer → cintura amunt.", "Reel dv 11/12",
       "Si pots parlar així, sense tallar-te, <b>vas en zona 2</b>."),
 ]
-
-HAVES = [
- have(r("b_mar.jpg", "Passeig"), "Corrent pel passeig (26/11)", "Reel promo (la resta)"),
- have(r("b_peus.jpg", "Peus"), "Peus corrent", "Reel B, recurs"),
+B = "Dl 7 · bloc B · fotos"
+FOTOS = [
+ ("R1", "Retrat amb paisatge", "De cintura amunt, somrient, la muntanya al fons. Espai buit a dalt.", "Story d'avui 18:00 + portades"),
+ ("R2", "Retrat seriós", "Mateix pla, mirada concentrada.", "Portades de lesions i mites"),
+ ("R3", "Cos sencer en un mirador", "Dret, mirant a càmera.", "Portades de curses i força"),
+ ("R4", "Assegut en una roca", "Mirant l'horitzó, braços als genolls.", "Carrusels, tancaments"),
+ ("R5", "Assegut amb molèstia", "Mà al genoll o al turmell.", "Portades de lesions"),
+ ("R6", "Acció congelada", "Ràfega saltant una pedra o corrent de cara.", "Portades dinàmiques"),
+ ("R7", "Horitzontal amb espai lateral", "Tu a un costat, paisatge a l'altre.", "Portades amb text al costat"),
 ]
+SHOTS += [shot(c, n, B, ph(n), d, "Vertical (R7 horitzontal) · ràfega de 5–10", u) for c, n, d, u in FOTOS]
+C = "Dt 8 · recursos per a la sèrie Prades"
+BROLL = [
+ ("U1", "Pujada corrent de cara", "Passa curta i ràpida cap a la càmera. 10 s."),
+ ("U2", "Pujada caminant ràpid", "Mans als genolls, després braços actius. De costat. 10 s."),
+ ("U4", "Peus en pujada", "Primer pla dels peus, de costat, càmera lenta. 5 s."),
+ ("U5", "Pujada des de dalt", "Càmera a dalt de tot, pla obert. 10 s."),
+ ("U6", "Arribada a dalt", "Arribes, respires, mires el paisatge, somrius. 6 s."),
+ ("B1", "Baixada tècnica de cara", "Mòbil a terra al final de la baixada. 10 s."),
+ ("B2", "Peus en baixada", "Primer pla, càmera lenta. 5 s."),
+ ("B3", "Baixada corredora", "De costat a 5 m, braços oberts. 10 s."),
+ ("B4", "Baixada malament vs bé", "Mateix pla: 1a frenant de talons; 2a cos endavant, passes curtes."),
+ ("P2", "Cordar-se les bambes", "Primer pla. 5 s (inici del Reel «un dia amb mi»)."),
+]
+SHOTS += [shot(c, n, C, ph(n), d, "Vertical · 2–3 preses", "Sèrie Prades (gener)") for c, n, d in BROLL]
 
 NORMES = [
- "<b>Roba de córrer</b> (la de trail). Sense gorra que faci ombra a la cara.",
- "<b>Segon 0 = ja en moviment</b>: comences a gravar 2 s abans d'entrar o de parlar.",
- "Frases curtes i amb energia. <b>3 preses de cada</b>. Si t'equivoques, repeteix-la sencera.",
- "Mòbil vertical al trípode, càmera del darrere 1×, bloqueig AE/AF a la cara (toca i mantén). Sol de cara o de costat, mai darrere.",
+ "<b>Roba de trail.</b> Dl 7: primer el bloc A (clips parlats, ~25 min), després el bloc B (fotos, ~20 min). Dt 8: recursos (~40 min).",
+ "<b>Segon 0 = ja en moviment:</b> comences a gravar 2 s abans de moure't o parlar.",
+ "Frases curtes, amb energia. <b>3 preses de cada clip.</b> Si t'equivoques, repeteix-la sencera.",
+ "Mòbil vertical al trípode, càmera del darrere 1×, bloqueig AE/AF a la cara. Sol de cara o de costat.",
  "Espai buit a dalt del cap: hi va el títol.",
- "Temps total: ~25 min. Envia cada clip adjuntat al xat amb el codi (H1, E1…).",
+ "<b>Envia'm abans de les 16:00 de dl 7</b>: R1 (story de les 18:00) i E1–E5 (Reel de dc 9). La resta, quan puguis. Codi a cada clip.",
+ "Marca cada pla aquí; els de dt 8 també queden marcats a la <a href=\"https://claude.ai/artifact/SbKkp21WiK4VL9ifRrQK7b\" style=\"color:var(--lime)\">guia de Prades</a>.",
 ]
 
+EXTRA = """<section><h2><span>+</span> Peu del Reel pulsacions (dv 11/12)</h2><div class="box"><pre style="white-space:pre-wrap;margin:0;font:inherit">""" + e(CAP_PULS) + """</pre></div></section>"""
+
 if __name__ == "__main__":
-    html_ = page("Rodatge Prades 7 des", "Rodatge <em>Prades · dl 7/12</em>",
-        "Reserva dt 8/12 · 3 Reels: ganxo del promo (dv 18/12), «4 errors de principiant» (dt 5/01) i pulsacions (dv 8/01).",
-        NORMES, GUIO, ["Reel", "Temps", "Imatge", "Text a pantalla"], SHOTS, HAVES,
-        "── REEL B · 4 errors (dt 5/01) ──\n\n" + S.CAP_ERR, [])
+    html_ = page("Rodatge Prades 7 des", "Prades <em>dl 7 i dt 8/12</em>",
+        "Clips per als Reels de dc 9 i dv 11, sessió de fotos de portada i recursos per a la sèrie de gener. Al final, el pla de publicacions fins a la cursa de la Riera de Gaià.",
+        NORMES, GUIO, ["Publicació", "Temps", "Material", "Text a pantalla"], SHOTS, [],
+        "── REEL 4 errors (dc 9/12) ──\n\n" + S.CAP_ERR, [], extra=EXTRA)
     out = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else D / "out" / "prades_7des.html"
     out.write_text(html_); print(out)
