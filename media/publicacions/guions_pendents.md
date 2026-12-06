@@ -19,9 +19,8 @@
 ## Què necessito de tu (resum)
 | Quan | Què | Per a |
 |---|---|---|
-| Dl 7/12 · 13:00 (reserva dt 8) | 11 clips curts parlant (polo Tonus) · [guia](https://claude.ai/artifact/1Rgb3TqCivrgvaVFk6DAZc) | Reels errors (dc 9/12), 3 regles (dv 11/12) i ganxo promo (dv 18/12) |
 | Dt 8/12 · 19:00 | Enviar el DM de col·laboració a la cursa (text a baix) | Reel Riera de Gaià (dg 13/12) |
-| Dc 9/12 · 13:00 (reserva dj 10) | 8 fotos a la consulta, polo Tonus · [guia](https://claude.ai/artifact/C3FN7KcRKfs6SpVNh6Fara) | Carrusel Pla d'atac (dt 15/12) |
+| Dc 9/12 o dj 10/12 · 13:00 (opcional; dl 7 i dt 8 festius) | Per prioritat: H1 (1 min) → P1 + P8 (2 min) → E1–E5 (8 min) · [guia](https://claude.ai/artifact/1Rgb3TqCivrgvaVFk6DAZc) | Promo 18/12 · carrusel 15/12 (la resta de diapositives amb fotos guardades) · Reel errors (dt 5/01) |
 | Dv 18/12 · 13:00 | Clips força + 2 fotos carrusel · [guia](https://claude.ai/artifact/X2cZqXvk1KQAePi1pUW6WZ) | Reel força (dt 29/12) + carrusel 3 pilars (dc 30/12) |
 | Dl 28/12 · Prades | C7 ganxo + C8 test de la parla · [guia Prades](https://claude.ai/artifact/SbKkp21WiK4VL9ifRrQK7b) | Reel pulsacions (dv 8/01) |
 | Dv 8/01 · 13:00 | 16 clips pliometria + core · [guia](https://claude.ai/artifact/GkVLtGumvYsuAatc755Lfu) | Reels dv 15 i dv 22/01 |
@@ -40,11 +39,10 @@ Vídeo de la cinta (consentiment signat), només text + música. El peu acaba am
 
 ---
 
-## Dc 9/12 · 10:00 · REEL «4 errors de principiant» (20 s) — NOVA VERSIÓ
+## Dt 5/01 · 10:00 · REEL «4 errors de principiant» (20 s) — MOGUT del 9/12 (6/12: Marc no pot gravar fins dc/dj; Any Nou és quan més gent comença)
 Guió, clips E1–E5, peu i refs a la [guia del dl 7/12](https://claude.ai/artifact/1Rgb3TqCivrgvaVFk6DAZc). Segon 0: tu entrant al pla («Quatre errors que fa gairebé tothom que comença a córrer»). Errors: allargar de cop (+10 %) · oblidar lesions d'abans · un sol dia per setmana · bamba «pel peu». Final congelat «Quin fas tu? 👇». Refs: Frandsen 2025, van Poppel 2021, Abrahamson 2025, Relph 2022, Malisoux 2025.
 
-## Dv 11/12 · 10:00 · REEL «3 regles per començar a córrer sense lesionar-te» (18 s) — NOU
-Germà del carrusel del dt 15/12. Clips T1–T5 (mateixa guia). 1 · caminar i córrer [Kemler 2022] · 2 · 9–12 setmanes [Relph 2023; Neason 2025] · 3 · força: −39 % lesions per sobrecàrrega [Leppänen 2024]. Final: «La guia completa, dimarts al meu perfil».
+## Reel «3 regles» — DESCARTAT (6/12): el contingut ja és al carrusel del 15/12; no hi ha temps de gravar.
 
 ## Dg 13/12 · 19:00 · REEL TRAIL RIERA DE GAIÀ en col·laboració (15–20 s) — NOU
 Escalfament (tu parlant) + sortida + arribada. Ubicació Riera de Gaià; col·laborador: compte de la cursa. **DM per enviar dt 8/12:**
