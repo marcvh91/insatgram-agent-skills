@@ -111,6 +111,12 @@ section h2{{margin-bottom:4px}} section .lead{{margin:0 0 10px}}
 <li>Envia-ho per dies, adjuntat al xat, i digues el codi del pla (p. ex. «U3 bona»).</li>
 <li>Seguretat: a l'hivern hi pot haver gel a les baixades de pedra; fes els plans tècnics on el terra estigui sec.</li>
 </ul></div></section>
+<section><h2>Què en sortirà: sèrie «Trail a Prades» (3 Reels)</h2><div class="box"><ul>
+<li><b>Dc 13/01 · «Un dia d'entrenament amb mi a Prades»</b> (20 s): P2 bambes → U1–U3 pujades → B1 baixada → P6 contrallum. Veu teva en off o C3 cansament al final.</li>
+<li><b>Dc 20/01 · «Baixar sense destrossar-te els quàdriceps»</b> (20 s): ganxo C1 + B1–B6 (passa curta, mirada lluny, braços oberts).</li>
+<li><b>Dc 27/01 · «Pujades: bastons i passa curta»</b> (20 s): ganxo C1 + U1–U7.</li>
+<li>Totes amb el segon 0 amb tu en moviment, títol ≤ 5 paraules i ubicació «Prades».</li>
+</ul></div></section>
 <section><h2>Roba</h2><div class="box"><ul>{roba}</ul></div></section>
 {"".join(days)}
 <p class="lead">Les marques es guarden i les veig jo també: així sé quins plans tens.</p>

@@ -1,5 +1,5 @@
 """Rodatge al gimnàs (dv 18/12): Reel «5 exercicis de força per córrer» (dt 29/12)
-+ fotos per al carrusel «Els 3 pilars de la força per córrer» (dl 21/12)."""
++ fotos per al carrusel «Els 3 pilars de la força per córrer» (dc 30/12)."""
 import pathlib, sys
 D = pathlib.Path(__file__).parent; sys.path.insert(0, str(D))
 from lib import *
@@ -7,9 +7,9 @@ R = D / "ref"
 def r(f, alt): return img(R / f, alt)
 def g(f, alt): return img(f"img/{f}", alt)   # il·lustracions de la guia d'exercicis (copiades al publicar)
 
-GANXO = "Si corres i només fas exercicis <b>lleugers</b>, et falten aquests <b>cinc</b>."
+GANXO = "Si corres i et queixes del <b>genoll</b>, potser no necessites repòs: necessites aquests <b>cinc</b>."
 
-CAPTION = """Si corres i només fas exercicis lleugers, et falten aquests 5 💪
+CAPTION = """El teu genoll no sempre necessita repòs: potser necessita força 💪
 
 1️⃣ Esquat pesat: la càrrega alta millora el temps i l'economia de cursa [1][2].
 2️⃣ Pes mort a una cama: glutis i isquiotibials treballant a una cama, com quan corres [3].
@@ -37,7 +37,7 @@ REFS = ["Les referències [3], [6] i [7] es completen amb el DOI verificat abans
         "Matís que no diem malament: els isomètrics no milloren l'economia en conjunt (Llanos-Lagos 2024) → al Reel els presentem com a força i tendó."]
 
 GUIO = [
- ("0–3 s", "G · Tu a càmera, de cintura amunt", "<b>5 EXERCICIS DE FORÇA PER CÓRRER</b>", "–"),
+ ("0–3 s", "G · Tu a càmera, de cintura amunt", "<b>EL TEU GENOLL VOL FORÇA</b>", "–"),
  ("3–9 s", "C1 · Esquat amb barra", "<b>Esquat pesat</b> · càrrega alta = millor temps", "[1][2]"),
  ("9–15 s", "C2 · Pes mort romanès a una cama", "<b>Pes mort a una cama</b>", "[3]"),
  ("15–21 s", "C3 · Isomètric en gambada al multipower", "<b>Empeny 3–5 s a tota força</b>", "[4][5]"),
@@ -67,10 +67,10 @@ SHOTS = [
       "De perfil, cos sencer, que hi càpiga tot el recorregut.", "Reel 29–34 s"),
  shot("F1", "Portada del carrusel", "Gimnàs · polo Tonus", r("polo_tonus_kiprun_somriu_1.jpg", "Referència: retrat amb objecte a les mans"),
       "Amb el polo de Tonus, un disc o una kettlebell a les mans, somrient. Fes-ne també una seriosa.",
-      "De cintura amunt, <b>un terç buit a dalt</b> per al títol.", "Carrusel 21/12 · diapositiva 1 (substitueix la foto del pijama negre si el contracte White Dragon no està signat)"),
+      "De cintura amunt, <b>un terç buit a dalt</b> per al títol.", "Carrusel 30/12 · diapositiva 1 (substitueix la foto del pijama negre si el contracte White Dragon no està signat)"),
  shot("F2", "Cadira a la paret", "Gimnàs · roba de córrer", r("q_paret.jpg", "Referència: cadira a la paret"),
       "Esquena a la paret, genolls a 90°, aguanta 20 s.",
-      "De perfil, cos sencer.", "Carrusel 21/12 · diapositiva 3 (exemple de tendons)"),
+      "De perfil, cos sencer.", "Carrusel 30/12 · diapositiva 3 (exemple de tendons)"),
 ]
 
 HAVES = [
@@ -79,7 +79,7 @@ HAVES = [
  have(r("q_esquat.jpg", "Il·lustració 3D"), "M3 · Il·lustracions 3D actuals", "Es queden al carrusel si no hi ha fotos noves"),
 ]
 
-EXTRA = """<section><h2><span>+</span> Carrusel del dl 21/12: què canvia amb les fotos</h2><div class="tw"><table>
+EXTRA = """<section><h2><span>+</span> Carrusel del dc 30/12: què canvia amb les fotos</h2><div class="tw"><table>
 <thead><tr><th>Diap.</th><th>Ara</th><th>Amb el rodatge</th></tr></thead><tbody>
 <tr><td>1</td><td>Foto amb pijama negre (cal el contracte White Dragon)</td><td><b>F1</b> amb el polo de Tonus</td></tr>
 <tr><td>2 i 6</td><td>Icones 3D</td><td>Retalls de F2, C1 i C4</td></tr>
@@ -94,7 +94,7 @@ PROMPTER = [("G", "Ganxo", "0–3 s", "", "", GANXO, "Mira a càmera i assenyala
 if __name__ == "__main__":
     html_ = page("Rodatge força al gimnàs",
         "Rodatge <em>força al gimnàs</em>",
-        "Dv 18/12 a les 13:00 · ~40 min · roba de córrer (i el polo de Tonus per a F1) · Reel «5 exercicis de força per córrer» (dt 29/12) + 2 fotos per al carrusel «Els 3 pilars de la força» (dl 21/12).",
+        "Dv 18/12 a les 13:00 · ~40 min · roba de córrer (i el polo de Tonus per a F1) · Reel «5 exercicis de força per córrer» (dt 29/12) + 2 fotos per al carrusel «Els 3 pilars de la força» (dc 30/12).",
         NORMES_BASE + ["Exercicis: cos sencer i 2 s de marge abans i després de cada clip.", "Material: barra i discos, kettlebell, multipower amb topalls, calaix de 30–50 cm."],
         GUIO, ["Temps", "Imatge", "Text a pantalla", "Ref."], SHOTS, HAVES, CAPTION, REFS, extra=EXTRA)
     out = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else D / "forca.html"
