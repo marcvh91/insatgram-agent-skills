@@ -7,8 +7,7 @@ overlays({
 })
 parts = [
  seg('p1', R/'IMG_4456.mov', 0.6, 3.1, 'p1'),
- seg('p3', R/'IMG_4457.mov', 0.6, 3.4, 'p2', vol=.5),
+ seg('p3', R/'IMG_4457.mov', 0.6, 3.6, 'p2', vol=.5),
+ seg('p4', R/'IMG_4457.mov', 4.2, 2.8, 'p3', vol=.5),
 ]
-grab(R/'IMG_4457.mov', 3.5, W/'p_last.png')
-parts.append(freeze('p4', W/'p_last.png', 1.8, 'p3'))
 concat(parts, 'reel_promo_v2.mp4')
