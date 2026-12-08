@@ -11,7 +11,7 @@ p{font-weight:600;font-size:44px;line-height:1.25;margin:22px 0 0;color:#e8ecef}
 </style></head><body><div class="g"></div><div class="t">
 <div class="p">ZONA 2</div>
 <h1>Corres amb<br><span>pulsòmetre?</span></h1>
-<p>Divendres t'explico com saber si vas suau, amb rellotge o sense 👇</p>
+<p>Dimecres t'explico com saber si vas suau, amb rellotge o sense 👇</p>
 </div></body></html>'''
 async def m():
   async with async_playwright() as p:

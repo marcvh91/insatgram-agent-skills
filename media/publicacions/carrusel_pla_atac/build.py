@@ -34,7 +34,7 @@ SL = [
 <p style="font-size:36px">No hi ha cap progressió perfecta demostrada. Si un dia et fa mal o vas molt cansat, <b>repeteix la setmana</b>.</p></div>
 <div class="pg">6/8</div><div class="ref">Ref. [5]</div>''',
  photo(7, 'c_7.png', 'PAS 4', 'Afegeix <span>força guiada</span>', 'Un programa de força de maluc i core <b>guiat</b> va reduir un <b>39 %</b> les lesions per sobrecàrrega en corredors que començaven.', 'Ref. [6]', bgs='1080px auto;background-position:center -60px'),
- photo(8, 'c_8.jpg', 'CÓRRER AMB CAP', 'Els 4 errors <span>ja els coneixes.</span>', 'Vols fer-ho <b>amb seguiment</b>? Divendres t\'explico com.<br>💾 Desa\'t el carrusel.', ''),
+ photo(8, 'c_8.jpg', 'CÓRRER AMB CAP', 'Els 4 errors <span>ja els coneixes.</span>', 'Vols fer-ho <b>amb seguiment</b>? El dimarts 29 t\'explico com.<br>💾 Desa\'t el carrusel.', ''),
 ]
 async def main():
     async with async_playwright() as p:
