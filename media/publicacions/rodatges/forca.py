@@ -67,7 +67,7 @@ SHOTS = [
       "De perfil, cos sencer, que hi càpiga tot el recorregut.", "Reel 29–34 s"),
  shot("F1", "Portada del carrusel", "Gimnàs · polo Tonus", r("polo_tonus_kiprun_somriu_1.jpg", "Referència: retrat amb objecte a les mans"),
       "Amb el polo de Tonus, un disc o una kettlebell a les mans, somrient. Fes-ne també una seriosa.",
-      "De cintura amunt, <b>un terç buit a dalt</b> per al títol.", "Carrusel 30/12 · diapositiva 1 (substitueix la foto del pijama negre si el contracte White Dragon no està signat)"),
+      "De cintura amunt, <b>un terç buit a dalt</b> per al títol.", "Carrusel 30/12 · diapositiva 1"),
  shot("F2", "Cadira a la paret", "Gimnàs · roba de córrer", r("q_paret.jpg", "Referència: cadira a la paret"),
       "Esquena a la paret, genolls a 90°, aguanta 20 s.",
       "De perfil, cos sencer.", "Carrusel 30/12 · diapositiva 3 (exemple de tendons)"),

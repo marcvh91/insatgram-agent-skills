@@ -1,5 +1,5 @@
 {
- "regla": "Fotos standard per a publicacions sense necessitats particulars. Variar: no repetir la mateixa foto en publicacions properes; registrar cada ús a usada_a. Les fotos pro_* (sessió White Dragon) NO es poden publicar fins que el contracte de cessió de drets estigui signat (pendent a 5 nov 2026); mentrestant, només tonus_*.",
+ "regla": "Fotos standard per a publicacions sense necessitats particulars. Variar: no repetir la mateixa foto en publicacions properes; registrar cada ús a usada_a. Les fotos pro_* (sessió White Dragon) es poden publicar: contracte de cessió de drets signat (confirmat per Marc el 8/12/2026).",
  "fotos": [
   {
    "fitxer": "tonus_camilla_tauleta_serios.jpg",
@@ -54,8 +54,7 @@
     1672,
     2504
    ],
-   "usada_a": [],
-   "bloquejada_fins_contracte": true
+   "usada_a": []
   },
   {
    "fitxer": "pro_camilla_bracos_creuats_vertical.jpg",
@@ -66,7 +65,6 @@
     2576
    ],
    "usada_a": [],
-   "bloquejada_fins_contracte": true,
    "usada": "story com demanar cita (27 nov 2026)"
   },
   {
@@ -77,8 +75,7 @@
     855,
     1280
    ],
-   "usada_a": [],
-   "bloquejada_fins_contracte": true
+   "usada_a": []
   },
   {
    "fitxer": "pro_retrat_perfil_bracos_creuats.jpg",
@@ -88,8 +85,7 @@
     1720,
     2576
    ],
-   "usada_a": [],
-   "bloquejada_fins_contracte": true
+   "usada_a": []
   },
   {
    "fitxer": "pro_retrat_tres_quarts.jpg",
@@ -99,8 +95,7 @@
     1699,
     2546
    ],
-   "usada_a": [],
-   "bloquejada_fins_contracte": true
+   "usada_a": []
   },
   {
    "fitxer": "pro_retrat_frontal.jpg",
@@ -110,8 +105,7 @@
     1704,
     2552
    ],
-   "usada_a": [],
-   "bloquejada_fins_contracte": true
+   "usada_a": []
   },
   {
    "fitxer": "pro_retrat_bracos_creuats_frontal.jpg",
@@ -122,7 +116,6 @@
     2446
    ],
    "usada_a": [],
-   "bloquejada_fins_contracte": true,
    "usada": "portada carrusel força (esbós, desembre 2026)"
   },
   {
@@ -133,8 +126,7 @@
     2473,
     1651
    ],
-   "usada_a": [],
-   "bloquejada_fins_contracte": true
+   "usada_a": []
   },
   {
    "fitxer": "pro_retrat_rialla_perfil.jpg",
@@ -144,8 +136,7 @@
     1656,
     2480
    ],
-   "usada_a": [],
-   "bloquejada_fins_contracte": true
+   "usada_a": []
   },
   {
    "fitxer": "polo_tonus_esceptic_gel_nabius_curcuma.jpg",
