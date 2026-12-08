@@ -1,0 +1,5 @@
+file '/home/claude/insatgram-agent-skills/media/publicacions/reel_pulsacions/work/p0.mp4'
+file '/home/claude/insatgram-agent-skills/media/publicacions/reel_pulsacions/work/p1.mp4'
+file '/home/claude/insatgram-agent-skills/media/publicacions/reel_pulsacions/work/p2.mp4'
+file '/home/claude/insatgram-agent-skills/media/publicacions/reel_pulsacions/work/p3.mp4'
+file '/home/claude/insatgram-agent-skills/media/publicacions/reel_pulsacions/work/p4.mp4'
