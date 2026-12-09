@@ -31,10 +31,10 @@ S[1] = f"""<div class="s" style="padding:0;background:#0B0F12">
 <div style="position:absolute;top:48px;left:70px;right:70px"><div class="k">Força per a corredors</div>
 <div style="font-weight:900;font-size:92px;line-height:.94;letter-spacing:-3.5px;text-transform:uppercase;color:#fff;margin-top:12px">Els 3 pilars <span style="color:#D4FF3F">de la força per córrer</span></div></div></div>"""
 
-def ill(img, w, h, bottom="", tag=""):
+def ill(img, w, h, bottom="", tag="", z=1.0):
     t = f'<div style="position:absolute;top:16px;left:16px;background:#D4FF3F;color:#0B0F12;font-size:22px;font-weight:900;padding:6px 12px;border-radius:8px;letter-spacing:1px">{tag}</div>' if tag else ""
     return (f'<div style="position:relative;width:{w}px;height:{h}px;border-radius:26px;overflow:hidden;background:#000;border:2px solid #222B31;box-shadow:0 20px 50px rgba(0,0,0,.45)">'
-            f'<img src="{U(img)}" style="position:absolute;left:5%;top:3%;width:90%;height:{"86%" if bottom else "94%"};background:#000;object-fit:contain;object-position:center {"35%" if bottom else "center"}">{t}'
+            f'<img src="{U(img)}" style="position:absolute;left:5%;top:3%;width:90%;height:{"86%" if bottom else "94%"};background:#000;object-fit:contain;object-position:center {"35%" if bottom else "center"};transform:scale({z})">{t}'
             f'<div style="position:absolute;left:0;right:0;bottom:0;padding:60px 14px 16px;background:linear-gradient(0deg,rgba(11,15,18,.92),rgba(11,15,18,0))">{bottom}</div></div>')
 def two(l, ls, r, rs):
     return (f'<div style="display:flex;justify-content:space-around"><div class="lab"><b style="color:#B9C1C6">{l}</b>{ls}</div>'
@@ -45,7 +45,7 @@ S[2] = f"""<div class="s">{pg(2)}<div class="k">Abans de començar</div>
 <h2>Fer exercicis <em>≠</em> estar preparat</h2>
 <p style="margin-top:30px">Equilibris, gomes i exercicis lleugers sumen. Però <b>si només fas això</b>, et falten peces. Córrer demana tres coses:</p>
 <div style="display:flex;justify-content:space-between;margin-top:70px">
-{ill('gpt_paret.png', 300, 560, one('Tendons', 'que aguantin'), '1')}{ill('gpt_esquat.png', 300, 560, one('Múscul', 'que empenyi'), '2')}{ill('gpt_salt.png', 300, 560, one('Potència', 'per rebotar'), '3')}</div></div>"""
+{ill('gpt_paret.png', 300, 560, one('Tendons', 'que aguantin'), '1', 1.22)}{ill('gpt_esquat.png', 300, 560, one('Múscul', 'que empenyi'), '2', 1.22)}{ill('gpt_salt.png', 300, 560, one('Potència', 'per rebotar'), '3', 1.22)}</div></div>"""
 
 S[3] = f"""<div class="s">{pg(3)}<div class="k">Pilar 1 · Tendons</div>
 <h2>Càrrega <em>alta</em>, tendó més fort</h2>
@@ -77,7 +77,7 @@ S[6] = f"""<div class="s">{pg(6)}<div class="k">Com ho encaixo?</div>
 <p style="margin-top:28px">Combinar mètodes (càrrega alta + pliometria) és el que <b>més millora el rendiment</b>{ref(3)}.</p>
 <div style="display:flex;gap:10px;margin-top:50px">{cells}</div>
 <p style="margin-top:44px;font-size:30px;color:#9AA5AC">Exemple orientatiu. Als estudis es feien <b>d'1 a 4 sessions</b> de força per setmana{ref(2,3)}. La força, lluny de les sèries o en dies de cursa suau.</p>
-<div style="display:flex;justify-content:space-between;margin-top:30px">{ill('gpt_paret.png', 290, 290, '', '1')}{ill('gpt_esquat.png', 290, 290, '', '2')}{ill('gpt_salt.png', 290, 290, '', '3')}</div>
+<div style="display:flex;justify-content:space-between;margin-top:30px">{ill('gpt_paret.png', 290, 290, '', z=1.18, tag='1')}{ill('gpt_esquat.png', 290, 290, '', z=1.18, tag='2')}{ill('gpt_salt.png', 290, 290, '', z=1.18, tag='3')}</div>
 {card('[3] Llanos-Lagos C et al. <i>Sports Med</i> 2024;54:1801 · Revisió sistemàtica i metaanàlisi')}</div>"""
 
 row = lambda ic, col, t: f'<div style="display:flex;gap:24px;align-items:flex-start;margin-top:30px"><div style="width:62px;height:62px;border-radius:50%;background:{col};color:#0B0F12;font-size:36px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0">{ic}</div><p style="font-size:34px">{t}</p></div>'
