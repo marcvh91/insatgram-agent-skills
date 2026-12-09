@@ -15,6 +15,9 @@ def face(src, ss, d, z=1.0, ov=None):
     ins = ['-ss', f'{ss:.3f}', '-i', str(src)] + (['-i', str(W / f'ov_{ov}.png')] if ov else [])
     fc = f'[0:v]{vf}[v];' + ('[v][1:v]overlay=0:0[o]' if ov else '[v]null[o]')
     piece('face', ins, fc, d)
+def still(src, t, d, ov):
+    img = W / 'still.png'; run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t:.3f}', '-i', str(src), '-frames:v', '1', '-vf', 'scale=1080:1920', str(img)])
+    piece('still', ['-loop', '1', '-i', str(img), '-i', str(W / f'ov_{ov}.png')], f'[0:v]fps={FPS},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[o]', d)
 def card(k, d):
     fc = (f"[0:v]scale=1080:1920,fps={FPS},scale=w='1080*(1+0.03*t/{d})':h=-2:eval=frame,crop=1080:1920[b];"
           f"[1:v]scale=w='560*min(1,0.5+0.5*t/0.2)':h=-1:eval=frame[i];[b][i]overlay=x=(W-w)/2:y=860+(560-h)/2:eval=frame,format=yuv420p[o]")
@@ -30,16 +33,16 @@ def photo(img, d, ov, y0=0.5):
 
 # ---- clips (in, durada)
 C = dict(A=('IMG_4473', 1.05, 2.70), B=('IMG_4475', 0.85, 3.85), C=('IMG_4476', 0.55, 3.80), D=('IMG_4481', 0.75, 8.10),
-         E=('IMG_4486', 0.60, 4.40), F=('IMG_4490', 0.80, 3.70))
+         E=('IMG_4490', 0.80, 3.70), F=('IMG_4486', 0.60, 4.40))
 src = lambda k: RAW / f'{C[k][0]}.mov'
-a, d = C['A'][1], C['A'][2]; face(src('A'), a, d, 1.0, 'hook')
+a, d = C['A'][1], C['A'][2]; still(src('A'), 0.433, 0.35, 'hook'); face(src('A'), a + 0.35, d - 0.35, 1.0, 'hook')
 b = C['B'][1]; card('dolor', 1.30); card('comencar', 1.44); card('temps', 3.85 - 2.74)
 c = C['C'][1]; face(src('C'), c, 3.80, 1.12)
 dd = C['D'][1]; face(src('D'), dd, 0.94, 1.0); broll(B8 / 'IMG_4457.mov', 1.35, 2.55 - 0.94, 'b_caminar')
 card('dies', 4.96 - 2.55); card('forca', 5.85 - 4.96); face(src('D'), dd + 5.85, 8.10 - 5.85, 1.12)
-e = C['E'][1]; face(src('E'), e, 1.13, 1.0); photo(FOT / 'pro_camilla_bracos_creuats_vertical.jpg', 2.41 - 1.13, 'b_fisio', 0.3)
-photo(FOT / 'trail_utmb_vallaran_2026_vertical.jpg', 4.40 - 2.41, 'b_trail', 0.25)
-f = C['F'][1]; face(src('F'), f, 3.70, 1.08)
+e = C['E'][1]; face(src('E'), e, 0.94, 1.0); photo(FOT / 'pro_camilla_bracos_creuats_vertical.jpg', 1.00, 'b_fisio', 0.3)
+photo(FOT / 'trail_utmb_vallaran_2026_vertical.jpg', 3.70 - 1.94, 'b_trail', 0.25)
+f = C['F'][1]; face(src('F'), f, 4.40, 1.08)
 card('cta', 1.6)
 
 lst = W / 'list.txt'; lst.write_text(''.join(f"file '{p.resolve()}'\n" for p in pieces))
@@ -55,7 +58,7 @@ T0 = {}; t = 0
 for k in 'ABCDEF': T0[k] = t; t += C[k][2]
 T0['G'] = t; TOT = t + 1.6
 fcs.append(''.join(f'[a{i}]' for i in range(7)) + 'concat=n=7:v=0:a=1,highpass=f=90,afftdn=nf=-25,loudnorm=I=-15:TP=-1.5:LRA=9,aresample=48000[voice]')
-wh = [T0['B'], T0['B'] + 1.30, T0['B'] + 2.74, T0['D'] + 0.94, T0['D'] + 2.55, T0['D'] + 4.96, T0['E'] + 1.13, T0['E'] + 2.41, T0['G']]
+wh = [T0['B'], T0['B'] + 1.30, T0['B'] + 2.74, T0['D'] + 0.94, T0['D'] + 2.55, T0['D'] + 4.96, T0['E'] + 0.94, T0['E'] + 1.94, T0['G']]
 for j, w in enumerate(wh):
     fcs.append(f"anoisesrc=d=0.32:c=pink:r=48000:a=0.5,highpass=f=1200,lowpass=f=7000,afade=t=in:d=0.08,afade=t=out:st=0.1:d=0.22,volume=0.22,adelay={int((w-0.08)*1000)}|{int((w-0.08)*1000)},aformat=channel_layouts=stereo[w{j}]")
 fcs.append('[voice]' + ''.join(f'[w{j}]' for j in range(len(wh))) + f'amix=inputs={len(wh)+1}:normalize=0:duration=first[out]')
@@ -78,8 +81,8 @@ EV += chunks(T0['C'], (0.30, 3.50), ['La majoria', 'de la gent', 'surt *sense pl
 EV += chunks(T0['D'], (0.20, 0.92), ['El que *funciona*:'], 0)
 EV += chunks(T0['D'], (5.85, 6.35), ['i algú'])
 EV += chunks(T0['D'], (6.55, 7.80), ["que t'ho ajusti", '*cada setmana*.'])
-EV += chunks(T0['E'], (0.30, 1.11), ['Sóc el *Marc*,'], 0)
-EV += chunks(T0['F'], (0.30, 3.30), ['Et faig', "el *pla d'atac*", 'i el revisem', 'cada setmana.', 'Comenta', '*PLA PERSONAL*'])
+EV += chunks(T0['E'], (0.30, 0.93), ['Sóc el *Marc*,'], 0)
+EV += chunks(T0['F'], (0.30, 4.15), ['Et faig', "el *pla d'atac*", 'i el revisem', 'cada setmana.', 'Comenta', '*PLA PERSONAL*'])
 hdr = '''[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
