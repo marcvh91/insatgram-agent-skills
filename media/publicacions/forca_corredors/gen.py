@@ -50,7 +50,7 @@ S[2] = f"""<div class="s">{pg(2)}<div class="k">Abans de començar</div>
 S[3] = f"""<div class="s">{pg(3)}<div class="k">Pilar 1 · Tendons</div>
 <h2>Càrrega <em>alta</em>, tendó més fort</h2>
 <div style="display:flex;gap:20px;margin-top:30px">
-{ill('q_aquil2.png', 490, 640, two('Poca càrrega', 'fibres laxes', 'Càrrega alta', 'tendó més fort'))}
+{ill('q_aquil_gpt.png', 490, 640, two('Poca càrrega', 'fibres laxes', 'Càrrega alta', 'tendó més fort'))}
 {ill('q_paret.png', 420, 640, one('Cadira a la paret', 'o esquat aguantant'), 'EXEMPLE')}</div>
 <p style="margin-top:34px">Carregar el tendó el fa més fort. El que més l'enforteix és <b>la càrrega alta</b>, no fer moltes repeticions lleugeres{ref(1)}.</p>
 {card('[1] Lazarczuk SL et al. <i>Sports Med</i> 2022 · Revisió sistemàtica i metaanàlisi · 61 estudis')}</div>"""
