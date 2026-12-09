@@ -60,7 +60,7 @@ S[4] = f"""<div class="s">{pg(4)}<div class="k">Pilar 2 · Múscul</div>
 <div style="display:flex;gap:20px;margin-top:30px">
 {ill('gpt_muscul.png', 490, 640, two('Abans', '', 'Després', 'més fibra'))}
 {ill('gpt_esquat.png', 420, 640, one('Esquat amb barra', 'càrrega alta'), 'EXEMPLE')}</div>
-<p style="margin-top:34px">Esquat, pont de glutis, gambades, bessó i sòleo. Amb <b>càrregues altes</b> (≥80 % del teu màxim) millora el <b>temps</b>{ref(3)} i gastes menys energia a cada passa{ref(2)}.</p>
+<p style="margin-top:34px">Esquat, pont de glutis, gambades, bessó i soli. Amb <b>càrregues altes</b> (≥80 % del teu màxim) millora el <b>temps</b>{ref(3)} i gastes menys energia a cada passa{ref(2)}.</p>
 {card('[2][3] Llanos-Lagos C et al. <i>Sports Med</i> 2024 · 2 revisions sistemàtiques i metaanàlisis')}</div>"""
 
 S[5] = f"""<div class="s">{pg(5)}<div class="k">Pilar 3 · Potència</div>
