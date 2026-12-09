@@ -34,7 +34,7 @@ S[1] = f"""<div class="s" style="padding:0;background:#0B0F12">
 def ill(img, w, h, bottom="", tag=""):
     t = f'<div style="position:absolute;top:16px;left:16px;background:#D4FF3F;color:#0B0F12;font-size:22px;font-weight:900;padding:6px 12px;border-radius:8px;letter-spacing:1px">{tag}</div>' if tag else ""
     return (f'<div style="position:relative;width:{w}px;height:{h}px;border-radius:26px;overflow:hidden;background:#000;border:2px solid #222B31;box-shadow:0 20px 50px rgba(0,0,0,.45)">'
-            f'<img src="{U(img)}" style="width:100%;height:100%;background:#000;object-fit:{"contain" if img in ("gpt_molla.png","gpt_muscul.png") else "cover"}">{t}'
+            f'<img src="{U(img)}" style="position:absolute;left:5%;top:3%;width:90%;height:{"86%" if bottom else "94%"};background:#000;object-fit:contain;object-position:center {"35%" if bottom else "center"}">{t}'
             f'<div style="position:absolute;left:0;right:0;bottom:0;padding:60px 14px 16px;background:linear-gradient(0deg,rgba(11,15,18,.92),rgba(11,15,18,0))">{bottom}</div></div>')
 def two(l, ls, r, rs):
     return (f'<div style="display:flex;justify-content:space-around"><div class="lab"><b style="color:#B9C1C6">{l}</b>{ls}</div>'
