@@ -1,0 +1,428 @@
+{
+ "genoll_n1": {
+  "badge": "NIVELL 1 · BÀSIC",
+  "title": "FORÇA DE GENOLL",
+  "level": "BÀSICA",
+  "sub": "Base per córrer i trail",
+  "ex": [
+   {
+    "img": "boxsquat",
+    "name": "Esquat a caixa",
+    "dose": "3×10",
+    "cue": "Toca la caixa i puja fort"
+   },
+   {
+    "img": "splitsquat",
+    "name": "Split squat estàtic",
+    "dose": "3×8/cama",
+    "cue": "Tronc alt, baixa recte"
+   },
+   {
+    "img": "stepdownlow",
+    "name": "Step-down lateral baix",
+    "dose": "3×8/cama",
+    "cue": "Baixa lent, genoll alineat",
+    "z": 1.15
+   },
+   {
+    "img": "pontuna",
+    "name": "Pont de glutis a una cama",
+    "dose": "3×10/cama",
+    "cue": "Pelvis quieta a dalt"
+   },
+   {
+    "img": "passeslat",
+    "name": "Passes laterals amb goma",
+    "dose": "3×12/costat",
+    "cue": "Passes curtes, genolls fora",
+    "z": 1.2
+   },
+   {
+    "img": "wallsit",
+    "name": "Isomètric a la paret",
+    "dose": "3×30–45″",
+    "cue": "Genolls a 90°, empeny el terra"
+   }
+  ]
+ },
+ "genoll_n2": {
+  "badge": "NIVELL 2 · INTERMEDI",
+  "title": "FORÇA DE GENOLL",
+  "level": "INTERMÈDIA",
+  "sub": "Més càrrega, a una cama",
+  "ex": [
+   {
+    "img": "gobletsquat",
+    "name": "Esquat goblet",
+    "dose": "3×8",
+    "cue": "Colzes endavant, pit alt"
+   },
+   {
+    "img": "bulgarakb",
+    "name": "Búlgara amb manuelles",
+    "dose": "3×8/cama",
+    "cue": "Genoll alineat, baixa recte"
+   },
+   {
+    "img": "stepupalt",
+    "name": "Step-up alt amb manuelles",
+    "dose": "3×8/cama",
+    "cue": "Puja amb la cama de dalt",
+    "z": 1.05
+   },
+   {
+    "img": "hipthrust",
+    "name": "Hip thrust amb barra",
+    "dose": "3×10",
+    "cue": "Pausa d'1 s a dalt"
+   },
+   {
+    "img": "pesmort",
+    "name": "Pes mort romanès a una cama",
+    "dose": "3×8/cama",
+    "cue": "Maluc enrere, esquena recta",
+    "z": 1.1
+   },
+   {
+    "img": "spanishsquat",
+    "name": "Spanish squat amb goma",
+    "dose": "3×45″",
+    "cue": "Tíbies verticals, empeny la goma",
+    "z": 1.15
+   }
+  ]
+ },
+ "genoll_n3": {
+  "badge": "NIVELL 3 · AVANÇAT",
+  "title": "FORÇA DE GENOLL",
+  "level": "AVANÇADA",
+  "sub": "Alta càrrega i control",
+  "warn": true,
+  "ex": [
+   {
+    "img": "esquat",
+    "name": "Esquat amb barra pesat",
+    "dose": "4×4–6",
+    "cue": "Baixa controlat, puja fort",
+    "z": 1.15
+   },
+   {
+    "img": "pistol",
+    "name": "Pistol squat a caixa",
+    "dose": "3×5/cama",
+    "cue": "Baixa lent fins a tocar"
+   },
+   {
+    "img": "stepupexpl",
+    "name": "Step-up explosiu amb pes",
+    "dose": "4×4/cama",
+    "cue": "Puja explosiu, baixa lent",
+    "z": 1.05
+   },
+   {
+    "img": "trapbar",
+    "name": "Pes mort amb trap bar",
+    "dose": "4×4–6",
+    "cue": "Empeny el terra, esquena neutra",
+    "z": 1.1
+   },
+   {
+    "img": "reversenordic",
+    "name": "Reverse nordic",
+    "dose": "3×5",
+    "cue": "Cos recte, torna controlat",
+    "z": 1.15
+   },
+   {
+    "img": "isomgambada",
+    "name": "Isomètric en gambada",
+    "dose": "4×5″",
+    "cue": "Empeny la barra a tota força",
+    "z": 1.15
+   }
+  ]
+ },
+ "plio_n1": {
+  "badge": "NIVELL 1 · BÀSIC",
+  "title": "PLIOMETRIA",
+  "level": "BÀSICA",
+  "sub": "Aprèn a aterrar",
+  "ex": [
+   {
+    "img": "saltlat",
+    "name": "Salts laterals de línia",
+    "dose": "3×15–20″",
+    "cue": "Contacte curt, tronc quiet",
+    "z": 1.2
+   },
+   {
+    "img": "corda",
+    "name": "Salt de corda",
+    "dose": "3×30″",
+    "cue": "Salts petits i ràpids",
+    "z": 1.2
+   },
+   {
+    "img": "caurefrenar",
+    "name": "Caure i frenar",
+    "dose": "3×5",
+    "cue": "Aterra i aguanta 2 s"
+   },
+   {
+    "img": "skipping",
+    "name": "Skipping",
+    "dose": "3×15–20″",
+    "cue": "Ritme alt, contacte curt"
+   },
+   {
+    "img": "cmjstick",
+    "name": "Salt vertical amb aturada",
+    "dose": "3×5",
+    "cue": "Salta i clava la recepció",
+    "z": 1.15
+   },
+   {
+    "img": "broadstick",
+    "name": "Salt endavant amb aturada",
+    "dose": "3×5",
+    "cue": "Aterra estable i sense soroll"
+   }
+  ]
+ },
+ "plio_n2": {
+  "badge": "NIVELL 2 · INTERMEDI",
+  "title": "PLIOMETRIA",
+  "level": "INTERMÈDIA",
+  "sub": "Més reactivitat",
+  "ex": [
+   {
+    "img": "pogo",
+    "name": "Pogo jumps",
+    "dose": "3×20″",
+    "cue": "Turmell rígid, rebot curt",
+    "z": 1.2
+   },
+   {
+    "img": "canviposicio",
+    "name": "Canvi de posició",
+    "dose": "3×20″",
+    "cue": "Canvia els peus a l'aire",
+    "z": 1.2
+   },
+   {
+    "img": "cauererebotar",
+    "name": "Drop jump",
+    "dose": "3×5",
+    "cue": "Cau i rebota ràpid",
+    "z": 1.05
+   },
+   {
+    "img": "bulgarasalt",
+    "name": "Búlgara amb salt",
+    "dose": "3×5/cama",
+    "cue": "Salta i aterra amortint",
+    "z": 1.15
+   },
+   {
+    "img": "depthjump",
+    "name": "Depth jump",
+    "dose": "3×5",
+    "cue": "Cau i salta al màxim",
+    "z": 1.0
+   },
+   {
+    "img": "skater",
+    "name": "Skater jumps",
+    "dose": "3×6/costat",
+    "cue": "Salt lateral i aguanta"
+   }
+  ]
+ },
+ "plio_n3": {
+  "badge": "NIVELL 3 · AVANÇAT",
+  "title": "PLIOMETRIA",
+  "level": "AVANÇADA",
+  "sub": "Potència amb càrrega",
+  "warn": true,
+  "ex": [
+   {
+    "img": "loadedjump",
+    "name": "Salt amb manuelles",
+    "dose": "4×4",
+    "cue": "Pes lleuger, salt màxim",
+    "z": 1.15
+   },
+   {
+    "img": "boxjumpkb",
+    "name": "Salt al calaix amb pes",
+    "dose": "4×4",
+    "cue": "Aterra suau a dalt",
+    "z": 1.15
+   },
+   {
+    "img": "dropmono",
+    "name": "Drop jump a una cama",
+    "dose": "3×4/cama",
+    "cue": "Calaix baix, rebot curt"
+   },
+   {
+    "img": "tanca",
+    "name": "Tanques a una cama",
+    "dose": "3×5/cama",
+    "cue": "Rebota sense pausa"
+   },
+   {
+    "img": "bounding",
+    "name": "Bounding",
+    "dose": "3×20 m",
+    "cue": "Passa llarga i elàstica"
+   },
+   {
+    "img": "saltgenolls",
+    "name": "Salt de genolls al caixó",
+    "dose": "3×4",
+    "cue": "Impuls des del maluc"
+   }
+  ]
+ },
+ "core_n1": {
+  "badge": "NIVELL 1 · BÀSIC",
+  "title": "CORE",
+  "level": "BÀSIC",
+  "sub": "Estabilitat per córrer millor",
+  "ex": [
+   {
+    "img": "deadbug",
+    "name": "Dead bug",
+    "dose": "3×8/costat",
+    "cue": "Llom enganxat a terra"
+   },
+   {
+    "img": "birddog",
+    "name": "Bird dog",
+    "dose": "3×8/costat",
+    "cue": "Allarga sense girar"
+   },
+   {
+    "img": "planxa",
+    "name": "Planxa frontal",
+    "dose": "3×30″",
+    "cue": "Cos recte, abdomen actiu"
+   },
+   {
+    "img": "planxalatb",
+    "name": "Planxa lateral",
+    "dose": "3×25″/costat",
+    "cue": "Maluc amunt, cos alineat"
+   },
+   {
+    "img": "pallof2",
+    "name": "Pallof press",
+    "dose": "3×10/costat",
+    "cue": "No et deixis girar",
+    "z": 1.15
+   },
+   {
+    "img": "marxapes",
+    "name": "Marxa amb pes a una mà",
+    "dose": "3×20 m",
+    "cue": "No t'inclinis cap al pes",
+    "z": 1.2
+   }
+  ]
+ },
+ "core_n2": {
+  "badge": "NIVELL 2 · INTERMEDI",
+  "title": "CORE",
+  "level": "INTERMEDI",
+  "sub": "Control dinàmic del tronc",
+  "ex": [
+   {
+    "img": "llenyataire",
+    "name": "Llenyataire amb goma",
+    "dose": "3×8/costat",
+    "cue": "El gir surt del tronc",
+    "z": 1.15
+   },
+   {
+    "img": "planxakb",
+    "name": "Planxa passant kettlebell",
+    "dose": "3×8",
+    "cue": "Maluc quiet"
+   },
+   {
+    "img": "halo",
+    "name": "Halo amb disc",
+    "dose": "3×6/costat",
+    "cue": "Costelles avall",
+    "z": 1.05
+   },
+   {
+    "img": "swing",
+    "name": "Swing amb kettlebell",
+    "dose": "3×12",
+    "cue": "Estén el maluc amb força",
+    "z": 1.15
+   },
+   {
+    "img": "bearcrawl",
+    "name": "Gateig d'ós",
+    "dose": "3×15 m",
+    "cue": "Genolls a 2 cm del terra"
+   },
+   {
+    "img": "hollow",
+    "name": "Hollow hold",
+    "dose": "3×20″",
+    "cue": "Llom enganxat a terra"
+   }
+  ]
+ },
+ "core_n3": {
+  "badge": "NIVELL 3 · AVANÇAT",
+  "title": "CORE",
+  "level": "AVANÇAT",
+  "sub": "Control sota càrrega",
+  "warn": true,
+  "ex": [
+   {
+    "img": "rollout",
+    "name": "Roll-out amb roda",
+    "dose": "3×6",
+    "cue": "No arquegis l'esquena"
+   },
+   {
+    "img": "copenhagen",
+    "name": "Planxa Copenhagen",
+    "dose": "3×20″/costat",
+    "cue": "Maluc amunt, cos recte"
+   },
+   {
+    "img": "tgu",
+    "name": "Turkish get-up",
+    "dose": "3×2/costat",
+    "cue": "Braç vertical, mira el pes",
+    "z": 1.1
+   },
+   {
+    "img": "landmine",
+    "name": "Landmine rotacional",
+    "dose": "3×8/costat",
+    "cue": "Gira amb els malucs"
+   },
+   {
+    "img": "renegade",
+    "name": "Renegade row",
+    "dose": "3×6/costat",
+    "cue": "Rema sense rotar"
+   },
+   {
+    "img": "hangingknee",
+    "name": "Genolls al pit penjat",
+    "dose": "3×8",
+    "cue": "Sense balanceig",
+    "z": 1.0
+   }
+  ]
+ }
+}
