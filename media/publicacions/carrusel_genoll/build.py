@@ -64,6 +64,8 @@ ft=f('Inter-BlackItalic.otf',150)
 for j,l in enumerate(["EL TEU","GENOLL","VOL","FORÇA"]):
     d.text((40,190+j*150),l,font=ft,fill=INK)
 fb=f('Inter-ExtraBold.otf',36)
+fl=f('Inter-Black.otf',40); tl="NIVELL 1 · BÀSIC"; wl=d.textlength(tl,font=fl)
+d.rectangle((44,H-236,44+wl+44,H-172),fill=INK); d.text((66,H-229),tl,font=fl,fill=CB)
 d.rectangle((44,H-150,470,H-88),fill=INK); d.text((64,H-143),"5 EXERCICIS  ›››",font=fb,fill=CB)
 cv.save(f'{D}/genoll_1.jpg',quality=94)
 # 2-6
