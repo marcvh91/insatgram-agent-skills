@@ -85,5 +85,5 @@ fc=f('Inter-BlackItalic.otf',64); t="COMENTA «FORÇA»"; w=d.textlength(t,font=
 d.text(((W-w)//2,930),t,font=fc,fill=BG)
 fn=f('Inter-Bold.otf',30); t="I T'HO PAUTO A MIDA"; w=d.textlength(t,font=fn); d.text(((W-w)//2,1080),t,font=fn,fill=INK)
 fp=f('Inter-ExtraBold.otf',30)
-d.text((44,H-110),"PROPER DIMECRES  →  PLIOMETRIA",font=fp,fill=INK)
+d.text((44,H-110),"DIVENDRES  →  PLIOMETRIA NIVELL 1",font=fp,fill=INK)
 cv.save(f'{D}/genoll_7.jpg',quality=94)
