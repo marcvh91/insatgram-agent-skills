@@ -12,7 +12,7 @@ body{margin:0;width:1080px;height:1920px;background:transparent;font-family:Inte
 .t{position:absolute;left:70px;right:70px;top:150px;text-align:center}
 h1{font-weight:900;font-size:118px;line-height:1;margin:0;letter-spacing:-2px;text-transform:uppercase} h1 span{color:#D4FF3F}
 .k{display:inline-block;background:#D4FF3F;color:#0B0F12;font-weight:900;font-size:64px;border-radius:18px;padding:8px 26px;text-transform:uppercase}
-.bars{position:absolute;left:90px;right:90px;top:140px;display:flex;flex-direction:column;gap:14px}
+.bars{position:absolute;left:90px;right:90px;top:1270px;display:flex;flex-direction:column;gap:14px}
 .b{display:flex;justify-content:space-between;align-items:center;border-radius:18px;padding:16px 28px;font-weight:900;font-size:58px;background:rgba(21,27,32,.85);color:#5d6a73;border:3px solid #25303A}
 .b small{font-size:36px;font-weight:700}
 .b.on{background:#D4FF3F;color:#0B0F12;border-color:#D4FF3F}
@@ -28,7 +28,7 @@ def bars(n):
         out.append(f'<div class="b {cls}">{a}<small>{b}</small></div>')
         if i == 0: out.append('<div class="l">— 2n llindar —</div>')
         if i == 1: out.append('<div class="l">— 1r llindar —</div>')
-    return '<div class="g" style="height:820px"></div><div class="bars">' + ''.join(out) + '</div>'
+    return '<div class="g" style="top:auto;bottom:0;height:900px;background:linear-gradient(to top,rgba(11,15,18,.85),rgba(11,15,18,.5) 60%,rgba(11,15,18,0))"></div><div class="bars">' + ''.join(out) + '</div>'
 OV = {
     'hook': '<div class="g"></div><div class="t"><h1>Què és<br><span>suau?</span></h1></div>',
     'zones': '<div class="g"></div><div class="t"><h1><span>5</span> zones<br>o <span>3</span>?</h1></div>',
@@ -80,7 +80,7 @@ for clip, cuts in PLANS:
         while len(ch) > 1 and len(ch[-1].replace('*', '')) < 8: ch[-2:] = [ch[-2] + ' ' + ch[-1]]
         s0, s1 = t + 0.08, t + d - 0.05; tot = sum(syl(c) for c in ch); x = s0
         for c in ch:
-            dd = (s1 - s0) * syl(c) / tot; subs.append((x, x + dd, c)); x += dd
+            dd = (s1 - s0) * syl(c) / tot; subs.append((x, x + dd, c, ov.startswith('z'))); x += dd
         t += d
 ea, eb = END[1], END[2]; d = eb - ea
 run(['ffmpeg', '-v', 'error', '-y', '-ss', str(ea), '-t', str(d), '-i', str(RAW / END[0]), '-i', str(W / 'ov_cta.png'),
@@ -98,11 +98,11 @@ def hl(s):
     return s
 # una paraula marcada que creua trossos: tanca/obre el color a cada tros
 fixed, open_ = [], False
-for s, e, c in subs:
+for s, e, c, low in subs:
     c2 = (('*' if open_ else '') + c); n = c2.count('*')
     if n % 2: c2 += '*'; open_ = True
     else: open_ = False
-    fixed.append((s, e, c2))
+    fixed.append((s, e, c2, low))
 hdr = '''[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -110,10 +110,11 @@ PlayResY: 1920
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: S,Inter Black,92,&H00FFFFFF,&H00FFFFFF,&H00120F0B,&H80000000,-1,0,0,0,100,100,-1,0,1,6,3,2,70,70,520,1
+Style: U,Inter Black,92,&H00FFFFFF,&H00FFFFFF,&H00120F0B,&H80000000,-1,0,0,0,100,100,-1,0,1,6,3,2,70,70,700,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 '''
-body = ''.join(f'Dialogue: 0,{ts(s)},{ts(e)},S,,0,0,0,,{{\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}}{hl(c)}\n' for s, e, c in fixed)
+body = ''.join(f'Dialogue: 0,{ts(s)},{ts(e)},{"U" if low else "S"},,0,0,0,,{{\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}}{hl(c)}\n' for s, e, c, low in fixed)
 (W / 'subs.ass').write_text(hdr + body)
 run(['ffmpeg', '-v', 'error', '-y', '-i', str(W / 'cat.mkv'), '-vf', f"ass={W / 'subs.ass'}",
      '-af', 'highpass=f=90,afftdn=nf=-25,loudnorm=I=-15:TP=-1.5:LRA=9,aresample=48000',
