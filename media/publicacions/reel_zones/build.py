@@ -57,7 +57,7 @@ PLANS = [
                    (8.45, 11.90, 'z2', 'el ritme de mitja o de marató.'), (12.35, 16.85, 'z3', 'Per sobre del segon, *intens*: les sèries.')]),
  ('IMG_4573.mov', [(0.70, 3.50, 'parla', 'Vas *suau* si pots dir *frases senceres*,'), (3.60, 4.45, 'parla', 'com ara.')]),
  ('IMG_4576.mp4', [(0.85, 3.65, 'pct', 'Fes-ne la *majoria suau*,'), (4.00, 5.35, 'pct', 'una part *moderada*'), (5.55, 6.65, 'pct', 'i poca *intensa*.'),
-                   (7.20, 10.70, 'pct', 'La proporció exacta depèn de *tu* i del teu objectiu.')]),
+                   (7.20, 10.70, 'pct', 'Tot depenent del teu *nivell* i del teu *objectiu*.')]),
 ]
 END = ('IMG_4577.mov', 1.5, 4.8)  # tu passant corrent + CTA
 
