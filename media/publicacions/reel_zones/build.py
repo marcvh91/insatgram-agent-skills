@@ -55,7 +55,7 @@ PLANS = [
                    (6.70, 9.00, 'zones', 'separades pels teus *dos llindars*.')]),
  ('IMG_4572.mp4', [(0.60, 4.85, 'z1', 'Per sota del primer llindar, *suau*: la base.'), (5.35, 8.20, 'z2', 'Entre els dos, *moderat*:'),
                    (8.45, 11.90, 'z2', 'el ritme de mitja o de marató.'), (12.35, 16.85, 'z3', 'Per sobre del segon, *intens*: les sèries.')]),
- ('IMG_4575.mov', [(0.75, 3.65, 'parla', 'Vas *suau* si pots dir *frases senceres*,'), (3.90, 6.05, 'parla', 'com ara.')]),
+ ('IMG_4573.mov', [(0.70, 3.50, 'parla', 'Vas *suau* si pots dir *frases senceres*,'), (3.60, 4.45, 'parla', 'com ara.')]),
  ('IMG_4576.mp4', [(0.85, 3.65, 'pct', 'Fes-ne la *majoria suau*,'), (4.00, 5.35, 'pct', 'una part *moderada*'), (5.55, 6.65, 'pct', 'i poca *intensa*.'),
                    (7.20, 10.70, 'pct', 'La proporció exacta depèn de *tu* i del teu objectiu.')]),
 ]
@@ -109,7 +109,7 @@ PlayResX: 1080
 PlayResY: 1920
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: S,Inter Black,92,&H00FFFFFF,&H00FFFFFF,&H00120F0B,&H80000000,-1,0,0,0,100,100,-1,0,1,6,3,2,70,70,520,1
+Style: S,Inter Black,92,&H00FFFFFF,&H00FFFFFF,&H00120F0B,&H80000000,-1,0,0,0,100,100,-1,0,1,6,3,2,70,70,330,1
 Style: U,Inter Black,92,&H00FFFFFF,&H00FFFFFF,&H00120F0B,&H80000000,-1,0,0,0,100,100,-1,0,1,6,3,2,70,70,700,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
