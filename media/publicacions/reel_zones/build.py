@@ -50,7 +50,7 @@ asyncio.run(_gen())
 # Text exacte del guió, repartit pels trams de veu detectats (segs.py)
 PLANS = [
  ('IMG_4567.mp4', [(0.50, 2.70, 'hook', 'Els *corredors més ràpids*'), (2.85, 4.85, 'hook', 'fan més quilòmetres *suaus*.'),
-                   (5.35, 5.95, 'hook', 'Però què és'), (6.15, 6.85, 'hook', '*suau*'), (7.15, 8.60, 'hook', 'per a *tu*?')]),
+                   (5.35, 8.60, 'hook', 'Però per a *tu*, quin és el ritme *suau*?')]),
  ('IMG_4569.mov', [(0.70, 2.95, 'zones', 'El rellotge té *5 zones*,'), (3.20, 6.25, 'zones', 'però la ciència en fa servir *3*,'),
                    (6.70, 9.00, 'zones', 'separades pels teus *dos llindars*.')]),
  ('IMG_4572.mp4', [(0.60, 4.85, 'z1', 'Per sota del primer llindar, *suau*: la base.'), (5.35, 8.20, 'z2', 'Entre els dos, *moderat*:'),
@@ -80,7 +80,7 @@ for clip, cuts in PLANS:
         while len(ch) > 1 and len(ch[-1].replace('*', '')) < 8: ch[-2:] = [ch[-2] + ' ' + ch[-1]]
         s0, s1 = t + 0.08, t + d - 0.05; tot = sum(syl(c) for c in ch); x = s0
         for c in ch:
-            dd = (s1 - s0) * syl(c) / tot; subs.append((x, x + dd, c, ov.startswith('z'))); x += dd
+            dd = (s1 - s0) * syl(c) / tot; subs.append((x, x + dd, c, ov in ('z1', 'z2', 'z3'))); x += dd
         t += d
 ea, eb = END[1], END[2]; d = eb - ea
 run(['ffmpeg', '-v', 'error', '-y', '-ss', str(ea), '-t', str(d), '-i', str(RAW / END[0]), '-i', str(W / 'ov_cta.png'),
