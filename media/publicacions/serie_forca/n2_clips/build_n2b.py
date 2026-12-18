@@ -1,0 +1,49 @@
+import subprocess, json, sys
+from PIL import Image, ImageDraw
+exec(open('/home/claude/cames/assets.py').read().split('# comparison')[0])
+exec(open('build_n2.py').read().split('for name,(title,items)')[0].split("REELS={")[0])  # imports, M, L, FPS
+FPS=30; G=3.5; S=5.0
+ITEMS=[('4760','ESQUAT GOBLET','3×8','Colzes endavant, pit alt'),
+ ('4762','BÚLGARA AMB PES','3×8/cama','Genoll alineat, baixa recte'),
+ ('4764','STEP-UP ALT AMB PES','3×8/cama','Puja amb la cama de dalt'),
+ ('4765','HIP THRUST AMB PES','3×10',"Pausa d'1 s a dalt"),
+ ('4767','PES MORT A UNA CAMA','3×8/cama','Maluc enrere, esquena recta'),
+ ('4768','SPANISH SQUAT AMB GOMA','3×45″','Tíbies verticals, empeny la goma')]
+START={'4768':4.0}
+M=json.load(open('motion.json'))
+def run(a): subprocess.run(['ffmpeg','-v','error','-y']+a,check=True)
+# 1) hip thrust tile, zoomed out: full width, aligned at bottom of the cell
+c='4765'; st=M[c]['start']
+vf=f'split[x][y];[x]scale=-2:870,crop=360:870,boxblur=20:2,eq=brightness=-0.12[bgb];[y]scale=360:640:flags=lanczos[fg];[bgb][fg]overlay=0:230,fps={FPS},setsar=1,split[a][b];[a][b]concat=n=2:v=1,trim=0:{2*L},setpts=PTS-STARTPTS'
+run(['-ss',str(st),'-t',str(L),'-i',f'src/IMG_{c}.mov','-filter_complex',f'[0:v]{vf}[o]','-map','[o]','-an','-c:v','libx264','-crf','14','-preset','fast',f't_{c}.mp4'])
+# 2) grid (same layout as before), G seconds
+ins=[]
+for c,*_ in ITEMS: ins+=['-i',f't_{c}.mp4']
+lay='0_0|360_0|720_0|0_1050|360_1050|720_1050'
+fc=f"color=c=0x0B0F12:s=1080x1920:r={FPS}:d={G}[bg];"+''.join(f'[{i}:v]' for i in range(6))+f"xstack=inputs=6:layout={lay}:fill=0x0B0F12[g];[bg][g]overlay=0:0[g2];[g2][6:v]overlay=0:0,format=yuv420p[o]"
+run(ins+['-i','ov_genoll_n2.png','-filter_complex',fc,'-map','[o]','-t',str(G),'-c:v','libx264','-crf','14','-preset','fast','s_grid.mp4'])
+# 3) full-screen segments
+def ov(i,name,sets,cue,fn):
+    im=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
+    f0=font(34); t='FORÇA DE GENOLL · NIVELL 2'; w=d.textlength(t,font=f0)
+    d.rounded_rectangle(((1080-w)/2-20,230,(1080+w)/2+20,284),radius=14,fill=(11,15,18,230)); d.text(((1080-w)/2,238),t,font=f0,fill=LIME+(255,))
+    for sz in (70,64,58,52):
+        f1=font(sz); lab=f'{i}  {name}'; w=d.textlength(lab,font=f1)
+        if w<=960: break
+    d.rounded_rectangle(((1080-w)/2-26,304,(1080+w)/2+26,304+sz+34),radius=18,fill=LIME+(255,)); d.text(((1080-w)/2,314),lab,font=f1,fill=(11,15,18,255))
+    f2=font(40); t2=f'{sets} · {cue}'; w=d.textlength(t2,font=f2)
+    y=304+sz+50
+    d.rounded_rectangle(((1080-w)/2-20,y,(1080+w)/2+20,y+62),radius=14,fill=(11,15,18,230)); d.text(((1080-w)/2,y+8),t2,font=f2,fill=(255,255,255,255))
+    im.save(fn)
+segs=['s_grid.mp4']
+for k,(c,name,sets,cue) in enumerate(ITEMS,1):
+    ov(f'{k}/6',name,sets,cue,f'ovf_{c}.png')
+    st=START.get(c,M[c]['start']); st=min(st,M[c]['dur']-S-0.05)
+    run(['-ss',str(st),'-t',str(S),'-i',f'src/IMG_{c}.mov','-i',f'ovf_{c}.png','-filter_complex',f'[0:v]scale=1080:1920:flags=lanczos,fps={FPS},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[o]','-map','[o]','-an','-t',str(S),'-c:v','libx264','-crf','14','-preset','fast',f's_{c}.mp4'])
+    segs.append(f's_{c}.mp4')
+ins=[]
+for s in segs: ins+=['-i',s]
+fc=''.join(f'[{i}:v]' for i in range(len(segs)))+f'concat=n={len(segs)}:v=1[o]'
+run(ins+['-filter_complex',fc,'-map','[o]','-c:v','libx264','-crf','21','-maxrate','14M','-bufsize','28M','-preset','medium','-pix_fmt','yuv420p','-movflags','+faststart','reel_genoll_n2.mp4'])
+run(['-ss','2.0','-i','reel_genoll_n2.mp4','-frames:v','1','-q:v','2','cover_genoll_n2.jpg'])
+print('ok')
