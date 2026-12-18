@@ -47,11 +47,35 @@ def ov(i,name,sets,cue,fn):
     y=304+sz+50
     d.rounded_rectangle(((1080-w)/2-20,y,(1080+w)/2+20,y+62),radius=14,fill=(11,15,18,230)); d.text(((1080-w)/2,y+8),t2,font=f2,fill=(255,255,255,255))
     im.save(fn)
+def wrap(d,text,f,maxw):
+    out=[];cur=''
+    for w in text.split():
+        t=(cur+' '+w).strip()
+        if d.textlength(t,font=f)<=maxw or not cur: cur=t
+        else: out.append(cur); cur=w
+    out.append(cur); return out
+SIDE={'4770':'R'}
+def ov_corner(i,name,sets,cue,fn,c):
+    im=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
+    MAXW={'4772':440}.get(c,360); X=40; y=110
+    def place(w): return X if SIDE.get(c,'L')=='L' else 1080-X-w
+    f0=font(28); t=HDR; w=d.textlength(t,font=f0); x=place(w+32)
+    d.rounded_rectangle((x,y,x+w+32,y+46),radius=12,fill=(11,15,18,230)); d.text((x+16,y+7),t,font=f0,fill=LIME+(255,)); y+=58
+    f1=font(54); lines=wrap(d,f'{i}  {name}',f1,MAXW); w=max(d.textlength(l,font=f1) for l in lines); x=place(w+40)
+    h=len(lines)*64+24
+    d.rounded_rectangle((x,y,x+w+40,y+h),radius=16,fill=LIME+(255,))
+    for k,l in enumerate(lines): d.text((x+20,y+10+k*64),l,font=f1,fill=(11,15,18,255))
+    y+=h+12
+    f2=font(32); lines=wrap(d,f'{sets} · {cue}',f2,MAXW); w=max(d.textlength(l,font=f2) for l in lines); x=place(w+32)
+    h=len(lines)*42+18
+    d.rounded_rectangle((x,y,x+w+32,y+h),radius=12,fill=(11,15,18,230))
+    for k,l in enumerate(lines): d.text((x+16,y+8+k*42),l,font=f2,fill=(255,255,255,255))
+    im.save(fn)
 segs=[f's_grid_{NAME}.mp4']
 for k,(c,name,sets,cue) in enumerate(ITEMS,1):
-    ov(f'{k}/6',name,sets,cue,f'ovf_{c}.png')
+    (ov(f'{k}/6',name,sets,cue,f'ovf_{c}.png') if NAME=='genoll_n2' else ov_corner(f'{k}/6',name,sets,cue,f'ovf_{c}.png',c))
     st=START.get(c,M[c]['start']); st=min(st,M[c]['dur']-S-0.05)
-    run(['-ss',str(st),'-t',str(S),'-i',f'src/IMG_{c}.mov','-i',f'ovf_{c}.png','-filter_complex',(f'[0:v]scale=1080:1920:flags=lanczos,fps={FPS},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[o]' if NAME=='genoll_n2' else f'[0:v]split[x][y];[x]scale=270:480,boxblur=10:2,eq=brightness=-0.15,scale=1080:1920[bg];[y]scale=810:1440:flags=lanczos[fg];[bg][fg]overlay=135:480,fps={FPS},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[o]'),'-map','[o]','-an','-t',str(S),'-c:v','libx264','-crf','14','-preset','fast',f's_{c}.mp4'])
+    run(['-ss',str(st),'-t',str(S),'-i',f'src/IMG_{c}.mov','-i',f'ovf_{c}.png','-filter_complex',f'[0:v]scale=1080:1920:flags=lanczos,fps={FPS},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[o]','-map','[o]','-an','-t',str(S),'-c:v','libx264','-crf','14','-preset','fast',f's_{c}.mp4'])
     segs.append(f's_{c}.mp4')
 ins=[]
 for s in segs: ins+=['-i',s]
