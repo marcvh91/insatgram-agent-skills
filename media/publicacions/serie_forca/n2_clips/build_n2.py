@@ -4,7 +4,7 @@ exec(open('/home/claude/cames/assets.py').read().split('# comparison')[0])
 M=json.load(open('motion.json')); L=6.0; FPS=30
 REELS={
  'genoll_n2':('FORÇA DE GENOLL',[('4760','ESQUAT GOBLET'),('4762','BÚLGARA AMB PES'),('4764','STEP-UP ALT'),('4765','HIP THRUST'),('4767','PES MORT A UNA CAMA'),('4768','SPANISH SQUAT')]),
- 'plio_n2':('PLIOMETRIA',[('4769','POGO JUMPS'),('4770','CANVI DE POSICIÓ'),('4772',"SALT DES D'ASSEGUT"),('4773','BÚLGARA AMB SALT'),('4774','DEPTH JUMP'),('4775','SKATER JUMPS')]),
+ 'plio_n2':('PLIOMETRIA',[('4769','POGO JUMPS'),('4770','LUNGE AMB SALT'),('4772',"SALT DES D'ASSEGUT"),('4773','BÚLGARA AMB SALT'),('4774','DEPTH JUMP'),('4775','SKATER JUMPS')]),
 }
 START={'4768':4.0}
 def overlay(title,labels,fn):
