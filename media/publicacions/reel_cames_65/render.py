@@ -5,7 +5,7 @@ W,H=1080,1920; FPS=30
 SC=1.0  # crops in intermediate coords
 import json
 CROPS={int(k):v for k,v in json.load(open('crops.json')).items()}
-CROPS[12]=[160,0,1300]
+
 def card(fn):
     im=cv2.imread(fn); return im
 CARDS={k:card(f) for k,f in [('c1','rm_1_triatleta40.png'),('c2','rm_2_sedentari74.png'),('c3','rm_3_triatleta70.png'),('c4','rm_4_forca40.png'),('cc','rm_comp.png')]}
@@ -58,12 +58,12 @@ SPEC=[
  dict(mode='full',crop=(130,0,1900),ov=[(txtimg([('NO CAL FER',WHITE,92),('TRIATLÓ',LIME,120)]),(540,1330),3)]),
  dict(mode='split',card='c4',anim=True,crop=(80,28,2000),ov=[(pill(['+50 % de quàdriceps'],46),(760,868),75)]),
  dict(mode='full',crop=(80,0,2000),ov=[(txtimg([('NOMÉS PER',WHITE,92),('AL MIRALL?',LIME,112)]),(540,1230),3)]),
- dict(mode='full',crop=(0,0,2160),ov=[(txtimg([('EL MÚSCUL',WHITE,92),('ES PERD',LIME,112),("SI NO L'UTILITZES",WHITE,74)]),(540,1150),3)]),
- dict(mode='full',crop=(0,0,2160),ov=[(txtimg([('CUIXES FORTES',LIME,100),('VIDA MÉS LLARGA*',WHITE,84)]),(540,1210),3),(foot('*Associació en estudis observacionals · Jayedi 2020 · Momma 2022',30),(540,1390),12)]),
+ dict(mode='full',crop=(0,0,2160),ov=[(txtimg([('EL MÚSCUL',WHITE,92),('ES PERD',LIME,112),("SI NO L'UTILITZES",WHITE,74)]),(540,1450),3)]),
+ dict(mode='full',crop=(0,0,2160),ov=[(txtimg([('CUIXES FORTES',LIME,100),('VIDA MÉS LLARGA*',WHITE,84)]),(540,1210),3),(txtimg([('*Associació en estudis observacionals',WHITE,32),('Jayedi 2020 · Momma 2022',WHITE,32)],stroke=4),(540,1400),12)]),
  dict(mode='full',crop=(265,928,1500),ov=[(txtimg([('30–60 MIN',LIME,124),('DE FORÇA A LA SETMANA',WHITE,64)]),(540,1180),3),(foot('Momma et al., Br J Sports Med 2022',30),(540,1345),12)]),
- dict(mode='full',crop=(0,0,2160),ov=[(txtimg([('NO ÉS PER',WHITE,92),('A LA FOTO',LIME,112)]),(540,1010),2),
-      (pill(['PUJAR ESCALES'],50,num='1'),(540,1210),35),(pill(['AIXECAR-TE DE LA CADIRA'],50,num='2'),(540,1330),79),(pill(['CÓRRER ALS 70'],50,num='3'),(540,1450),111)]),
- dict(mode='full',crop=(130,25,1900),ov=[(txtimg([('COMENÇA',WHITE,96),('ARA',LIME,140)]),(540,1080),3),(pill(['Envia-ho a qui diu','que la força no és per a ell'],44),(540,1340),14)]),
+ dict(mode='full',crop=None,ov=[(txtimg([('NO ÉS NOMÉS PER',WHITE,78),("VEURE'T MILLOR",LIME,96)]),(540,1000),3),
+      (pill(['PUJAR ESCALES'],50,num='1'),(540,1200),48),(pill(['AIXECAR-TE DE LA CADIRA'],50,num='2'),(540,1320),114),(pill(['CÓRRER ALS 70'],50,num='3'),(540,1440),152)]),
+ dict(mode='full',crop=None,ov=[(txtimg([("NO ESPERIS A PERDRE'L",WHITE,60),('COMENÇA ARA',LIME,112)]),(540,960),3),(pill(['Envia-ho a qui diu','que la força no és per a ell'],44),(540,1200),14)]),
 ]
 for s in SPEC:
     s['ov']=[(rgba(p),c,f0) for p,c,f0 in s.get('ov',[])]
@@ -122,9 +122,9 @@ def frames(only=None):
         cap.release()
 if __name__=='__main__':
     if sys.argv[1]=='stills':
-        want={(i,int(round(f))) for i in range(len(SPEC)) for f in [40]} | {(0,0),(12,140),(13,60),(7,100),(3,60)}
-        for i,k,c in frames(want): cv2.imwrite(f'st/s{i:02d}_{k:03d}.jpg',c,[cv2.IMWRITE_JPEG_QUALITY,80])
+        want={(i,int(round(f))) for i in range(len(SPEC)) for f in [40]} | {(0,0),(12,160),(13,60),(11,200),(9,90),(7,100),(3,60)}
+        for i,k,c in frames(want): cv2.imwrite(f'st2/s{i:02d}_{k:03d}.jpg',c,[cv2.IMWRITE_JPEG_QUALITY,80])
     else:
-        p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','video_only.mp4'],stdin=subprocess.PIPE)
+        p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-preset','medium','-crf','16','-pix_fmt','yuv420p','video_only.mp4'],stdin=subprocess.PIPE)
         for i,k,c in frames(): p.stdin.write(c.tobytes())
         p.stdin.close(); p.wait()

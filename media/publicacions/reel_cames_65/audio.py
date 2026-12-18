@@ -1,5 +1,6 @@
 import numpy as np, subprocess, wave
-N=[23,84,119,100,87,93,55,181,86,118,119,176,159,91]
+import subprocess as sp
+N=[int(sp.run(["ffprobe","-v","error","-count_frames","-select_streams","v","-show_entries","stream=nb_read_frames","-of","csv=p=0",f"seg/v{i:02d}.mp4"],capture_output=True,text=True).stdout) for i in range(14)]
 SR=48000; out=[]; starts=[]; pos=0
 for i,n in enumerate(N):
     raw=subprocess.run(['ffmpeg','-v','error','-i',f'seg/a{i:02d}.wav','-f','s16le','-ac','1','-ar','48000','-'],capture_output=True).stdout
@@ -10,7 +11,7 @@ for i,n in enumerate(N):
 x=np.concatenate(out)
 # pops on badges of seg 12
 t=np.arange(int(0.06*SR))/SR; pop=(np.sin(2*np.pi*880*t)*np.exp(-t*60)*0.18*32767).astype(np.float32)
-for fr in (35,79,111):
+for fr in (48,114,152):
     p=starts[12]+round(fr/30*SR); x[p:p+len(pop)]+=pop
 x=np.clip(x,-32767,32767).astype(np.int16)
 w=wave.open('voice.wav','wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(x.tobytes()); w.close()
